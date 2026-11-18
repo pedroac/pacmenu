@@ -1,0 +1,558 @@
+# Hindi translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "इंटरनेट"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "इंटरनेट वेब ऑनलाइन नेटवर्क"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "कार्यालय"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "कार्यालय दस्तावेज़ काम"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "संगीत और वीडियो"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "मीडिया संगीत वीडियो ऑडियो ध्वनि फ़िल्में"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "चित्र"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "चित्र तस्वीरें फ़ोटो ग्राफ़िक्स ड्रॉइंग"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "खेल"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "खेल गेम खेलना मज़ा"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "प्रोग्रामिंग"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "प्रोग्रामिंग कोड डेवलपर विकास"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "सीखना"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "सीखना शिक्षा स्कूल विज्ञान अध्ययन"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "सेटिंग्स पसंद विकल्प कॉन्फ़िगरेशन"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "सिस्टम"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "सिस्टम प्रशासन"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "उपकरण"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "उपकरण यूटिलिटी सहायक"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "अन्य"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "अन्य"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "इंटरनेट वेब ब्राउज़र www ऑनलाइन सर्फ़"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "इंटरनेट नेटवर्क ऑनलाइन"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "ईमेल मेल संदेश"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "चैट संदेश बातचीत"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "वीडियो कॉल मीटिंग"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "फ़ाइलें फ़ोल्डर एक्सप्लोरर प्रबंधक"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "डाउनलोड अपलोड फ़ाइलें"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "टर्मिनल कंसोल कमांड लाइन शेल"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "टेक्स्ट संपादक नोटपैड लिखना"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "दस्तावेज़ वर्ड लिखना पत्र"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "स्प्रेडशीट तालिकाएँ संख्याएँ गणना"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "स्लाइड प्रस्तुति"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "कैलकुलेटर गणित संख्याएँ"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "कैलेंडर तिथियाँ एजेंडा"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "संगीत ऑडियो ध्वनि"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "संगीत गाने"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "वीडियो फ़िल्में"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "चलाना प्लेयर"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "रिकॉर्ड"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "चित्र तस्वीरें फ़ोटो व्यूअर"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "फ़ोटो तस्वीरें कैमरा"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "चित्र तस्वीरें पेंट बनाना"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "चित्र तस्वीरें बनाना"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "खेल गेम खेलना मज़ा"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "प्रोग्रामिंग कोड संपादक"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "सिस्टम मॉनिटर प्रक्रियाएँ"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "ज़िप संग्रह संपीड़ित फ़ाइलें"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "प्रिंट प्रिंटर"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "सॉफ़्टवेयर इंस्टॉल अपडेट पैकेज"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "सुरक्षा पासवर्ड गोपनीयता"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "शब्दकोश शब्द"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "नक्शे स्थान"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "फ़ोल्डर फ़ोल्डर्स"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "आपके दस्तावेज़"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "दस्तावेज़ फ़ाइलें कागज़ टेक्स्ट पत्र"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "इंटरनेट से फ़ाइलें"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "डाउनलोड डाउनलोड फ़ाइलें"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "फ़ोटो और चित्र"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "चित्र तस्वीरें फ़ोटो"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "गाने और ऑडियो"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "संगीत गाने ऑडियो ध्वनि"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "फ़िल्में और क्लिप"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "वीडियो फ़िल्में क्लिप"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "आपके डेस्कटॉप की फ़ाइलें"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "डेस्कटॉप"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "होम"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "आपका निजी फ़ोल्डर"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "होम निजी फ़ाइलें दस्तावेज़"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "लॉक"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "स्क्रीन लॉक करें"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "लॉक स्क्रीन सुरक्षित दूर"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "बाहर"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "अपना सत्र बंद करें"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "बाहर लॉगआउट लॉग आउट साइन आउट निकलना सत्र"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: %dx%d आकार का बफ़र नहीं बन सका\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: Wayland कम्पोज़िटर से कनेक्ट नहीं हो सका\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: कम्पोज़िटर में %s नहीं है\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: rsvg-convert इंस्टॉल नहीं है, इसलिए SVG आइकन नहीं दिखाए जाते\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: %s नहीं खुल सका: %s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "कोई टर्मिनल नहीं है"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "कमांड बहुत लंबी है"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: %s शुरू नहीं हो सका\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: %s नहीं लिखा जा सका\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "उपयोग: %s [विकल्प]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         उच्च कंट्रास्ट: काला और सफ़ेद\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   टेक्स्ट का आकार, 0.5 से 2.5 (डिफ़ॉल्ट 1)\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         यह सहायता\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot फ़ाइल [--size WxH] [--query टेक्स्ट]\n"
+"             कम्पोज़िटर के बिना मेनू को PNG फ़ाइल में बनाता है\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "सेटिंग्स pacmenu.conf में हैं: /usr/share/doc/pacmenu में pacmenu.conf देखें।\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: भाषा \"%s\" का उपयोग नहीं हो सका\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: टेक्स्ट का आकार %.1f से %.1f के बीच होना चाहिए\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: --size चौड़ाईxऊँचाई है, जैसे 1920x1080\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: अज्ञात विकल्प %s (-h आज़माएँ)\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: %s को अनदेखा किया जा रहा है: यह केवल आपका निजी नहीं है\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "%s के रूप में लॉग इन हैं।"
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "खोजने के लिए टाइप करें। Page Down और Page Up अनुभाग बदलते हैं।"
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "ज़रूरी"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "हाल में इस्तेमाल किए"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "सभी ऐप, प्रकार के अनुसार"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "\"%.60s\" के लिए कुछ नहीं मिला।"
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "कोई और शब्द आज़माएँ, जैसे इंटरनेट, संगीत या डाउनलोड।"
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "वापस"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d ऐप"
+msgstr[1] "%d ऐप"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "फ़ोल्डर"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "सत्र"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "ऐप, फ़ोल्डर और सेटिंग्स खोजें"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s?"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "कुछ नहीं मिला।"
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d परिणाम।"
+msgstr[1] "%d परिणाम।"
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s।"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: पढ़ा नहीं जा सकता: %s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "सामान्य फ़ाइल नहीं है"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "बहुत बड़ी"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "पढ़ा नहीं जा सकता"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s, अनदेखा किया गया\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: पंक्ति बहुत लंबी है, अनदेखी की गई\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: पंक्ति में NUL बाइट है, अनदेखी की गई\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: \"कुंजी = मान\" अपेक्षित था\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: \"%s = %s\" अनदेखा किया गया\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: बहुत बड़ी है, बाकी अनदेखा किया गया\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s: स्पीच सर्वर से संपर्क नहीं हो सका, इसलिए कुछ बोला नहीं जाएगा\n"

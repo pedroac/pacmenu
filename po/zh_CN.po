@@ -1,0 +1,556 @@
+# Chinese (Simplified) translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "互联网"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "互联网 网络 上网 在线"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "办公"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "办公 文档 工作"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "音乐和视频"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "媒体 音乐 视频 音频 声音 电影"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "图片"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "图像 图片 照片 图形 绘图"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "游戏"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "游戏 玩 娱乐"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "编程"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "编程 代码 开发者 开发"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "学习"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "学习 教育 学校 科学 学业"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "设置"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "设置 首选项 选项 配置"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "系统"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "系统 管理"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "工具"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "工具 实用程序 附件"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "其他"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "其他"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "互联网 网页 浏览器 www 在线 上网"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "互联网 网络 在线"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "电子邮件 邮件 信息"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "聊天 消息 交谈"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "视频通话 会议"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "文件 文件夹 资源管理器 管理器"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "下载 上传 文件"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "终端 控制台 命令行 shell"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "文本 编辑器 记事本 写作"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "文档 word 写作 信件"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "电子表格 表格 数字 计算"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "幻灯片 演示文稿"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "计算器 数学 数字"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "日历 日期 日程"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "音乐 音频 声音"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "音乐 歌曲"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "视频 电影"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "播放 播放器"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "录制 录音"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "图像 图片 照片 查看器"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "照片 图片 相机"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "图像 图片 绘画 画画"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "图像 图片 绘制"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "游戏 玩 娱乐"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "编程 代码 编辑器"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "系统 监视器 进程"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "zip 归档 压缩 文件"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "打印 打印机"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "软件 安装 更新 软件包"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "安全 密码 隐私"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "词典 单词"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "地图 地点"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "文件夹 目录"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "您的文档"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "文档 文件 文稿 文本 信件"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "来自互联网的文件"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "下载 下载 文件"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "照片和图像"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "图片 图像 照片"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "歌曲和音频"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "音乐 歌曲 音频 声音"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "电影和短片"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "视频 电影 短片 影片"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "桌面上的文件"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "桌面"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "主文件夹"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "您的个人文件夹"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "主文件夹 个人 文件 文档"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "锁定"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "锁定屏幕"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "锁定 屏幕 安全 离开"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "退出"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "关闭您的会话"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "退出 注销 登出 结束 会话"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: 无法创建 %dx%d 的缓冲区\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: 无法连接到 Wayland 合成器\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: 合成器没有 %s\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: 未安装 rsvg-convert，因此不显示 SVG 图标\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: 无法打开 %s：%s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "没有终端"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "命令太长"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: 无法启动 %s\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: 无法写入 %s\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "用法：%s [选项]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         高对比度：黑白\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   文字大小，0.5 到 2.5（默认 1）\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         此帮助\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot 文件 [--size WxH] [--query 文本]\n"
+"             不使用合成器，将菜单绘制到 PNG 文件\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "设置位于 pacmenu.conf：请参阅 /usr/share/doc/pacmenu 中的 pacmenu.conf。\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: 无法使用语言 \"%s\"\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: 文字大小必须在 %.1f 到 %.1f 之间\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: --size 的格式是 宽x高，例如 1920x1080\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: 未知选项 %s（请尝试 -h）\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: 忽略 %s：它不是您私有的\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "已以 %s 登录。"
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "输入即可搜索。Page Down 和 Page Up 切换分区。"
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "常用"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "最近使用"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "所有应用，按类型"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "没有找到 \"%.60s\"。"
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "试试其他词，例如互联网、音乐或下载。"
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "返回"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d 个应用"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "文件夹"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "会话"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "搜索应用、文件夹和设置"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s？"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "取消"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "没有找到。"
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d 个结果。"
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s。"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: 无法读取：%s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "不是常规文件"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "太大"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "无法读取"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s，已忽略\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: 行太长，已忽略\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: 行中含有 NUL 字节，已忽略\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: 应为 \"键 = 值\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: 已忽略 \"%s = %s\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: 太大，其余部分将被忽略\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s：无法连接语音服务器，因此不会朗读\n"

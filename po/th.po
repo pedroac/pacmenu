@@ -1,0 +1,556 @@
+# Thai translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "อินเทอร์เน็ต"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "อินเทอร์เน็ต เว็บ ออนไลน์ เครือข่าย"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "สำนักงาน"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "สำนักงาน เอกสาร งาน"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "เพลงและวิดีโอ"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "สื่อ เพลง วิดีโอ เสียง ภาพยนตร์"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "ภาพ รูปถ่าย กราฟิก วาดภาพ"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "เกม"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "เกม เล่น สนุก"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "การเขียนโปรแกรม"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "เขียนโปรแกรม โค้ด นักพัฒนา พัฒนา"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "การเรียนรู้"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "เรียนรู้ การศึกษา โรงเรียน วิทยาศาสตร์ เรียน"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "ตั้งค่า การกำหนดลักษณะ ตัวเลือก การกำหนดค่า"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "ระบบ"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "ระบบ การดูแลระบบ"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "เครื่องมือ"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "เครื่องมือ ยูทิลิตี้ อุปกรณ์เสริม"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "อื่น ๆ"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "อื่น ๆ"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "อินเทอร์เน็ต เว็บ เบราว์เซอร์ www ออนไลน์ ท่องเว็บ"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "อินเทอร์เน็ต เครือข่าย ออนไลน์"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "อีเมล จดหมาย ข้อความ"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "แชต ข้อความ พูดคุย"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "วิดีโอคอล ประชุม"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "ไฟล์ โฟลเดอร์ เอ็กซ์พลอเรอร์ ตัวจัดการ"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "ดาวน์โหลด อัปโหลด ไฟล์"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "เทอร์มินัล คอนโซล บรรทัดคำสั่ง เชลล์"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "ข้อความ โปรแกรมแก้ไข สมุดบันทึก เขียน"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "เอกสาร เวิร์ด เขียน จดหมาย"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "สเปรดชีต ตาราง ตัวเลข คำนวณ"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "สไลด์ งานนำเสนอ"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "เครื่องคิดเลข คณิตศาสตร์ ตัวเลข"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "ปฏิทิน วันที่ นัดหมาย"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "เพลง เสียง"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "เพลง บทเพลง"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "วิดีโอ ภาพยนตร์"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "เล่น เครื่องเล่น"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "บันทึก อัด"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "ภาพ รูปถ่าย โปรแกรมดูภาพ"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "รูปถ่าย ภาพ กล้อง"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "ภาพ วาด ระบายสี"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "ภาพ วาด"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "เกม เล่น สนุก"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "เขียนโปรแกรม โค้ด ตัวแก้ไข"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "ระบบ ตัวตรวจสอบ กระบวนการ"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "zip ไฟล์บีบอัด บีบอัด ไฟล์"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "พิมพ์ เครื่องพิมพ์"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "ซอฟต์แวร์ ติดตั้ง อัปเดต แพ็กเกจ"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "ความปลอดภัย รหัสผ่าน ความเป็นส่วนตัว"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "พจนานุกรม คำ"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "แผนที่ สถานที่"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "โฟลเดอร์ แฟ้ม"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "เอกสารของคุณ"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "เอกสาร ไฟล์ กระดาษ ข้อความ จดหมาย"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "ไฟล์จากอินเทอร์เน็ต"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "ดาวน์โหลด ดาวน์โหลด ไฟล์"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "รูปถ่ายและภาพ"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "ภาพ รูปถ่าย"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "เพลงและเสียง"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "เพลง บทเพลง เสียง"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "ภาพยนตร์และคลิป"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "วิดีโอ ภาพยนตร์ คลิป"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "ไฟล์บนเดสก์ท็อปของคุณ"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "เดสก์ท็อป"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "โฮม"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "โฟลเดอร์ส่วนตัวของคุณ"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "โฮม ส่วนตัว ไฟล์ เอกสาร"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "ล็อก"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "ล็อกหน้าจอ"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "ล็อก หน้าจอ ปลอดภัย ไม่อยู่"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "ออก"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "ปิดเซสชันของคุณ"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "ออก ออกจากระบบ ล็อกเอาต์ จบเซสชัน"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: สร้างบัฟเฟอร์ขนาด %dx%d ไม่ได้\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: เชื่อมต่อกับคอมโพสิเตอร์ Wayland ไม่ได้\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: คอมโพสิเตอร์ไม่มี %s\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: ไม่ได้ติดตั้ง rsvg-convert จึงไม่แสดงไอคอน SVG\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: เปิด %s ไม่ได้: %s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "ไม่มีเทอร์มินัล"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "คำสั่งยาวเกินไป"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: เริ่ม %s ไม่ได้\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: เขียน %s ไม่ได้\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "วิธีใช้: %s [ตัวเลือก]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         ความคมชัดสูง: ขาวดำ\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   ขนาดข้อความ 0.5 ถึง 2.5 (ค่าเริ่มต้น 1)\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         วิธีใช้นี้\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot ไฟล์ [--size WxH] [--query ข้อความ]\n"
+"             วาดเมนูลงไฟล์ PNG โดยไม่ต้องใช้คอมโพสิเตอร์\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "การตั้งค่าอยู่ใน pacmenu.conf: ดู pacmenu.conf ใน /usr/share/doc/pacmenu\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: ใช้ภาษา \"%s\" ไม่ได้\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: ขนาดข้อความต้องอยู่ระหว่าง %.1f ถึง %.1f\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: --size คือ กว้างxสูง เช่น 1920x1080\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: ไม่รู้จักตัวเลือก %s (ลอง -h)\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: ข้าม %s: ไม่ใช่ไฟล์ส่วนตัวของคุณ\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "เข้าสู่ระบบเป็น %s"
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "พิมพ์เพื่อค้นหา Page Down และ Page Up เปลี่ยนส่วน"
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "สิ่งจำเป็น"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "ใช้ล่าสุด"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "แอปทั้งหมด แยกตามประเภท"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "ไม่พบ \"%.60s\""
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "ลองคำอื่น เช่น อินเทอร์เน็ต เพลง หรือดาวน์โหลด"
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "กลับ"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d แอป"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "เซสชัน"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "ค้นหาแอป โฟลเดอร์ และการตั้งค่า"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s?"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "ไม่พบอะไร"
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d ผลลัพธ์"
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: อ่านไม่ได้: %s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "ไม่ใช่ไฟล์ปกติ"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "ใหญ่เกินไป"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "อ่านไม่ได้"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s ข้ามไป\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: บรรทัดยาวเกินไป ข้ามไป\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: บรรทัดมีไบต์ NUL ข้ามไป\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: คาดว่าจะเป็น \"คีย์ = ค่า\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: ข้าม \"%s = %s\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: ใหญ่เกินไป ส่วนที่เหลือจะถูกข้าม\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s: ติดต่อเซิร์ฟเวอร์เสียงพูดไม่ได้ จึงจะไม่มีเสียงพูด\n"

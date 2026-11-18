@@ -1,0 +1,558 @@
+# Hebrew translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Hebrew\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "אינטרנט"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "אינטרנט רשת מקוון אתר"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "משרד"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "משרד מסמכים עבודה"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "מוזיקה ווידאו"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "מדיה מוזיקה וידאו שמע צליל סרטים"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "תמונות"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "תמונות צילומים גרפיקה ציור"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "משחקים"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "משחקים משחק לשחק כיף"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "תכנות"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "תכנות קוד מפתח פיתוח"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "למידה"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "למידה חינוך בית ספר מדע לימוד"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "הגדרות"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "הגדרות העדפות אפשרויות תצורה"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "מערכת"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "מערכת ניהול"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "כלים"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "כלים שירותים אביזרים"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "אחר"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "אחר"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "אינטרנט רשת דפדפן www מקוון גלישה"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "אינטרנט רשת מקוון"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "דואר אלקטרוני אימייל הודעות"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "צ'אט הודעות שיחה"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "שיחת וידאו פגישה"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "קבצים תיקיות סייר מנהל"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "הורדה העלאה קבצים"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "מסוף קונסולה שורת פקודה מעטפת"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "טקסט עורך פנקס כתיבה"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "מסמכים וורד כתיבה מכתבים"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "גיליון אלקטרוני טבלאות מספרים חישוב"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "שקופיות מצגת"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "מחשבון מתמטיקה מספרים"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "לוח שנה תאריכים יומן"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "מוזיקה שמע צליל"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "מוזיקה שירים"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "וידאו סרטים"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "ניגון נגן"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "הקלטה"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "תמונות צילומים מציג"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "צילומים תמונות מצלמה"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "תמונות ציור צביעה"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "תמונות ציור"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "משחק משחקים לשחק כיף"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "תכנות קוד עורך"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "מערכת צג תהליכים"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "zip ארכיון דחיסה קבצים"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "הדפסה מדפסת"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "תוכנה התקנה עדכון חבילות"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "אבטחה סיסמה פרטיות"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "מילון מילים"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "מפות מקומות"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "תיקייה תיקיות"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "המסמכים שלך"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "מסמכים קבצים ניירות טקסט מכתבים"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "קבצים מהאינטרנט"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "הורדות הורדה קבצים"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "תמונות וצילומים"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "תמונות צילומים"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "שירים ושמע"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "מוזיקה שירים שמע צליל"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "סרטים וקליפים"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "וידאו סרטים קליפים"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "קבצים בשולחן העבודה שלך"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "שולחן עבודה"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "בית"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "התיקייה האישית שלך"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "בית אישי קבצים מסמכים"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "נעילה"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "נעילת המסך"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "נעילה מסך אבטחה הרחק"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "יציאה"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "סגירת ההפעלה שלך"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "יציאה התנתקות סיום הפעלה"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: לא ניתן ליצור מאגר בגודל %dx%d\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: לא ניתן להתחבר למלחין Wayland\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: למלחין אין %s\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: rsvg-convert אינו מותקן, ולכן סמלי SVG אינם מוצגים\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: לא ניתן לפתוח את %s: %s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "אין מסוף"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "הפקודה ארוכה מדי"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: לא ניתן להפעיל את %s\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: לא ניתן לכתוב את %s\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "שימוש: %s [אפשרויות]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         ניגודיות גבוהה: שחור ולבן\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   גודל הטקסט, 0.5 עד 2.5 (ברירת מחדל 1)\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         עזרה זו\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot קובץ [--size WxH] [--query טקסט]\n"
+"             מצייר את התפריט לקובץ PNG, בלי מלחין\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "ההגדרות נמצאות ב-pacmenu.conf: ראו את pacmenu.conf ב-/usr/share/doc/pacmenu.\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: לא ניתן להשתמש בשפה \"%s\"\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: גודל הטקסט חייב להיות בין %.1f ל-%.1f\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: --size הוא רוחבxגובה, כמו 1920x1080\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: אפשרות לא מוכרת %s (נסו -h)\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: מתעלם מ-%s: הוא אינו פרטי שלך\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "מחובר בתור %s."
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "הקלידו כדי לחפש. Page Down ו-Page Up מחליפים מדור."
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "עיקריים"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "בשימוש לאחרונה"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "כל היישומים, לפי סוג"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "לא נמצא דבר עבור \"%.60s\"."
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "נסו מילה אחרת, כמו אינטרנט, מוזיקה או הורדות."
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "חזרה"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d יישום"
+msgstr[1] "%d יישומים"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "תיקייה"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "הפעלה"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "חיפוש יישומים, תיקיות והגדרות"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s?"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "לא נמצא דבר."
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d תוצאה."
+msgstr[1] "%d תוצאות."
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s."
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: לא ניתן לקריאה: %s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "אינו קובץ רגיל"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "גדול מדי"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "לא ניתן לקריאה"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s, מתעלם\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: שורה ארוכה מדי, מתעלם\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: בשורה יש בייט NUL, מתעלם\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: צפוי \"מפתח = ערך\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: מתעלם מ-\"%s = %s\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: גדול מדי, השאר ייתעלם\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s: לא ניתן להתחבר לשרת הדיבור, ולכן לא יושמע דבר\n"

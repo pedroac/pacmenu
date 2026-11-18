@@ -1,0 +1,557 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 17:05+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr ""
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr ""
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr ""
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr ""
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr ""
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr ""
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr ""
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr ""
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr ""
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr ""
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr ""
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr ""
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr ""
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr ""
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr ""
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr ""
+
+#: src/catalog.c:28
+msgid "System"
+msgstr ""
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr ""
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr ""
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr ""
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr ""
+
+#: src/catalog.c:30
+msgid "other"
+msgstr ""
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr ""
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr ""
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr ""
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr ""
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr ""
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr ""
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr ""
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr ""
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr ""
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr ""
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr ""
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr ""
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr ""
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr ""
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr ""
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr ""
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr ""
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr ""
+
+#: src/catalog.c:60
+msgid "record"
+msgstr ""
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr ""
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr ""
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr ""
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr ""
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr ""
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr ""
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr ""
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr ""
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr ""
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr ""
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr ""
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr ""
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr ""
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr ""
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr ""
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr ""
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr ""
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr ""
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr ""
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr ""
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr ""
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr ""
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr ""
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr ""
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr ""
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr ""
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr ""
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr ""
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr ""
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr ""
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr ""
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr ""
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr ""
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr ""
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr ""
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr ""
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr ""
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr ""
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr ""
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr ""
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr ""
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr ""
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr ""
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr ""
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr ""
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr ""
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr ""
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr ""
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+
+#: src/main.c:156
+msgid ""
+"Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr ""
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr ""
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr ""
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr ""
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr ""
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr ""
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr ""
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr ""
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr ""
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr ""
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr ""
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr ""
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr ""
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr ""
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr ""
+
+#: src/ui.c:607
+msgid "Session"
+msgstr ""
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr ""
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr ""
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr ""
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr ""
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] ""
+msgstr[1] ""
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr ""
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr ""

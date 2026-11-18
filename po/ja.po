@@ -1,0 +1,556 @@
+# Japanese translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "インターネット"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "インターネット ウェブ オンライン ネットワーク"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "オフィス"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "オフィス 文書 仕事"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "音楽とビデオ"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "メディア 音楽 ビデオ オーディオ 音 映画"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "画像"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "画像 写真 グラフィックス 描画"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "ゲーム"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "ゲーム 遊ぶ 楽しい"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "プログラミング"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "プログラミング コード 開発者 開発"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "学習"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "学習 教育 学校 科学 勉強"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "設定"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "設定 環境設定 オプション 構成"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "システム"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "システム 管理"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "ツール"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "ツール ユーティリティ アクセサリ"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "その他"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "その他"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "インターネット ウェブ ブラウザ www オンライン サーフィン"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "インターネット ネットワーク オンライン"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "メール 電子メール メッセージ"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "チャット メッセージ 会話"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "ビデオ通話 会議"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "ファイル フォルダ エクスプローラ マネージャ"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "ダウンロード アップロード ファイル"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "ターミナル コンソール コマンドライン シェル"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "テキスト エディタ メモ帳 書く"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "文書 ワード 書く 手紙"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "表計算 表 数字 計算"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "スライド プレゼンテーション"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "電卓 数学 数字"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "カレンダー 日付 予定"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "音楽 オーディオ 音"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "音楽 曲"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "ビデオ 映画"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "再生 プレーヤー"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "録音 録画"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "画像 写真 ビューア"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "写真 画像 カメラ"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "画像 ペイント 描く"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "画像 描く"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "ゲーム 遊ぶ 楽しい"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "プログラミング コード エディタ"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "システム モニタ プロセス"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "zip アーカイブ 圧縮 ファイル"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "印刷 プリンタ"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "ソフトウェア インストール 更新 パッケージ"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "セキュリティ パスワード プライバシー"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "辞書 単語"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "地図 場所"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "フォルダ フォルダー"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "あなたの文書"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "文書 ファイル 書類 テキスト 手紙"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "インターネットからのファイル"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "ダウンロード ダウンロード ファイル"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "写真と画像"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "画像 写真"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "曲とオーディオ"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "音楽 曲 オーディオ 音"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "映画とクリップ"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "ビデオ 映画 クリップ"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "デスクトップ上のファイル"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "デスクトップ"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "ホーム"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "あなたの個人用フォルダ"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "ホーム 個人 ファイル 文書"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "ロック"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "画面をロックします"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "ロック 画面 セキュリティ 離席"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "ログアウト"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "セッションを終了します"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "終了 ログアウト サインアウト セッション"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: %dx%d のバッファを作成できません\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: Wayland コンポジタに接続できません\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: コンポジタに %s がありません\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: rsvg-convert がインストールされていないため、SVG アイコンは表示されません\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: %s を開けません: %s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "ターミナルがありません"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "コマンドが長すぎます"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: %s を起動できません\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: %s に書き込めません\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "使い方: %s [オプション]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         高コントラスト: 白黒\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   文字サイズ、0.5〜2.5 (既定値 1)\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         このヘルプ\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot ファイル [--size WxH] [--query テキスト]\n"
+"             コンポジタなしでメニューを PNG ファイルに描画します\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "設定は pacmenu.conf にあります: /usr/share/doc/pacmenu の pacmenu.conf を参照してください。\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: 言語 \"%s\" を使用できません\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: 文字サイズは %.1f から %.1f の間でなければなりません\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: --size は 幅x高さ の形式です (例: 1920x1080)\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: 不明なオプション %s (-h を試してください)\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: %s を無視します: 自分専用ではありません\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "%s としてログインしています。"
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "入力して検索します。Page Down と Page Up でセクションを切り替えます。"
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "基本"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "最近使った"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "すべてのアプリ (種類別)"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "\"%.60s\" は見つかりませんでした。"
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "別の言葉を試してください。例: インターネット、音楽、ダウンロード。"
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "戻る"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d 個のアプリ"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "フォルダ"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "セッション"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "アプリ、フォルダ、設定を検索"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s？"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "見つかりませんでした。"
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d 件の結果。"
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s。"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: 読み取れません: %s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "通常のファイルではありません"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "大きすぎます"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "読み取れません"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s、無視しました\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: 行が長すぎるため無視しました\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: 行に NUL バイトがあるため無視しました\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: \"キー = 値\" が必要です\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: \"%s = %s\" を無視しました\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: 大きすぎます。残りは無視されます\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s: 音声サーバーに接続できないため、何も読み上げません\n"

@@ -1,0 +1,566 @@
+# Arabic translation of pacmenu.
+# Copyright (C) 2026 the pacmenu authors
+# This file is distributed under the same license as the pacmenu package.
+# Machine-written: please review with a native speaker.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pacmenu 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"PO-Revision-Date: 2026-11-18 00:00+0000\n"
+"Last-Translator: machine translation, not reviewed\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+
+#. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
+#. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
+#: src/catalog.c:20
+msgid "Internet"
+msgstr "الإنترنت"
+
+#: src/catalog.c:20
+msgid "internet web online network"
+msgstr "إنترنت ويب متصل شبكة"
+
+#: src/catalog.c:21
+msgid "Office"
+msgstr "المكتب"
+
+#: src/catalog.c:21
+msgid "office documents work"
+msgstr "مكتب مستندات عمل"
+
+#: src/catalog.c:22
+msgid "Music and Video"
+msgstr "الموسيقى والفيديو"
+
+#: src/catalog.c:22
+msgid "media music video audio sound movies"
+msgstr "وسائط موسيقى فيديو صوت صوتيات أفلام"
+
+#: src/catalog.c:23
+msgid "Pictures"
+msgstr "الصور"
+
+#: src/catalog.c:23
+msgid "images pictures photos graphics drawing"
+msgstr "صور فوتوغرافيا رسوميات رسم"
+
+#: src/catalog.c:24
+msgid "Games"
+msgstr "الألعاب"
+
+#: src/catalog.c:24
+msgid "games game play fun"
+msgstr "ألعاب لعبة لعب تسلية"
+
+#: src/catalog.c:25
+msgid "Programming"
+msgstr "البرمجة"
+
+#: src/catalog.c:25
+msgid "programming code developer development"
+msgstr "برمجة شيفرة مطور تطوير"
+
+#: src/catalog.c:26
+msgid "Learning"
+msgstr "التعلم"
+
+#: src/catalog.c:26
+msgid "learning education school science study"
+msgstr "تعلم تعليم مدرسة علوم دراسة"
+
+#: src/catalog.c:27
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: src/catalog.c:27
+msgid "settings preferences options configuration"
+msgstr "إعدادات تفضيلات خيارات ضبط"
+
+#: src/catalog.c:28
+msgid "System"
+msgstr "النظام"
+
+#: src/catalog.c:28
+msgid "system administration"
+msgstr "نظام إدارة"
+
+#: src/catalog.c:29
+msgid "Tools"
+msgstr "الأدوات"
+
+#: src/catalog.c:29
+msgid "tools utilities accessories"
+msgstr "أدوات خدمات ملحقات"
+
+#: src/catalog.c:30
+msgid "Other"
+msgstr "أخرى"
+
+#: src/catalog.c:30
+msgid "other"
+msgstr "أخرى"
+
+#. TRANSLATORS: the words a person types to find apps of this kind, separated by spaces, in your
+#. * language. The English ones keep working.
+#: src/catalog.c:41
+msgid "internet web browser www online surf"
+msgstr "إنترنت ويب متصفح www متصل تصفح"
+
+#: src/catalog.c:42
+msgid "internet network online"
+msgstr "إنترنت شبكة متصل"
+
+#: src/catalog.c:43
+msgid "email mail messages"
+msgstr "بريد إلكتروني رسائل"
+
+#: src/catalog.c:44 src/catalog.c:45
+msgid "chat messages talk"
+msgstr "دردشة رسائل محادثة"
+
+#: src/catalog.c:46
+msgid "video call meeting"
+msgstr "مكالمة فيديو اجتماع"
+
+#: src/catalog.c:47
+msgid "files folders explorer manager"
+msgstr "ملفات مجلدات مستكشف مدير"
+
+#: src/catalog.c:48
+msgid "download upload files"
+msgstr "تنزيل رفع ملفات"
+
+#: src/catalog.c:49
+msgid "terminal console command line shell"
+msgstr "طرفية وحدة تحكم سطر الأوامر شل"
+
+#: src/catalog.c:50
+msgid "text editor notepad write"
+msgstr "نص محرر مفكرة كتابة"
+
+#: src/catalog.c:51
+msgid "documents word write letters"
+msgstr "مستندات وورد كتابة رسائل"
+
+#: src/catalog.c:52
+msgid "spreadsheet tables numbers calculation"
+msgstr "جدول بيانات جداول أرقام حساب"
+
+#: src/catalog.c:53
+msgid "slides presentation"
+msgstr "شرائح عرض تقديمي"
+
+#: src/catalog.c:54
+msgid "calculator math numbers"
+msgstr "آلة حاسبة رياضيات أرقام"
+
+#: src/catalog.c:55
+msgid "calendar dates agenda"
+msgstr "تقويم تواريخ جدول أعمال"
+
+#: src/catalog.c:56
+msgid "music audio sound"
+msgstr "موسيقى صوت صوتيات"
+
+#: src/catalog.c:57
+msgid "music songs"
+msgstr "موسيقى أغاني"
+
+#: src/catalog.c:58
+msgid "video movies films"
+msgstr "فيديو أفلام"
+
+#: src/catalog.c:59
+msgid "play player"
+msgstr "تشغيل مشغل"
+
+#: src/catalog.c:60
+msgid "record"
+msgstr "تسجيل"
+
+#: src/catalog.c:61
+msgid "images pictures photos viewer"
+msgstr "صور عارض"
+
+#: src/catalog.c:62
+msgid "photos pictures camera"
+msgstr "صور كاميرا"
+
+#: src/catalog.c:63
+msgid "images pictures paint draw"
+msgstr "صور رسم تلوين"
+
+#: src/catalog.c:64
+msgid "images pictures draw"
+msgstr "صور رسم"
+
+#: src/catalog.c:65
+msgid "game games play fun"
+msgstr "لعبة ألعاب لعب تسلية"
+
+#: src/catalog.c:66
+msgid "programming code editor"
+msgstr "برمجة شيفرة محرر"
+
+#: src/catalog.c:67
+msgid "system monitor processes"
+msgstr "نظام مراقب عمليات"
+
+#: src/catalog.c:68
+msgid "zip archive compress files"
+msgstr "zip أرشيف ضغط ملفات"
+
+#: src/catalog.c:69
+msgid "print printer"
+msgstr "طباعة طابعة"
+
+#: src/catalog.c:70
+msgid "software install update packages"
+msgstr "برامج تثبيت تحديث حزم"
+
+#: src/catalog.c:71
+msgid "security password privacy"
+msgstr "أمان كلمة مرور خصوصية"
+
+#: src/catalog.c:72
+msgid "dictionary words"
+msgstr "قاموس كلمات"
+
+#: src/catalog.c:73
+msgid "maps places"
+msgstr "خرائط أماكن"
+
+#: src/catalog.c:296
+msgid "folder folders"
+msgstr "مجلد مجلدات"
+
+#: src/catalog.c:304
+msgid "Your documents"
+msgstr "مستنداتك"
+
+#: src/catalog.c:304
+msgid "documents files papers text letters"
+msgstr "مستندات ملفات أوراق نص رسائل"
+
+#: src/catalog.c:305
+msgid "Files from the internet"
+msgstr "ملفات من الإنترنت"
+
+#: src/catalog.c:305
+msgid "downloads download files"
+msgstr "تنزيلات تنزيل ملفات"
+
+#: src/catalog.c:306
+msgid "Photos and images"
+msgstr "الصور والرسوم"
+
+#: src/catalog.c:306
+msgid "pictures images photos pics"
+msgstr "صور رسوم لقطات"
+
+#: src/catalog.c:307
+msgid "Songs and audio"
+msgstr "الأغاني والصوتيات"
+
+#: src/catalog.c:307
+msgid "music songs audio sound"
+msgstr "موسيقى أغاني صوت صوتيات"
+
+#: src/catalog.c:308
+msgid "Movies and clips"
+msgstr "الأفلام ومقاطع الفيديو"
+
+#: src/catalog.c:308
+msgid "videos movies films clips"
+msgstr "فيديو أفلام مقاطع"
+
+#: src/catalog.c:309
+msgid "Files on your desktop"
+msgstr "ملفات سطح المكتب"
+
+#: src/catalog.c:309
+msgid "desktop"
+msgstr "سطح المكتب"
+
+#: src/catalog.c:313
+msgid "Home"
+msgstr "المجلد الشخصي"
+
+#: src/catalog.c:313
+msgid "Your personal folder"
+msgstr "مجلدك الشخصي"
+
+#: src/catalog.c:313
+msgid "home files personal documents"
+msgstr "شخصي منزل ملفات مستندات"
+
+#: src/catalog.c:326
+msgid "Lock"
+msgstr "قفل"
+
+#: src/catalog.c:326
+msgid "Lock the screen"
+msgstr "قفل الشاشة"
+
+#: src/catalog.c:326
+msgid "lock screen secure away"
+msgstr "قفل شاشة أمان بعيد"
+
+#: src/catalog.c:327
+msgid "Leave"
+msgstr "خروج"
+
+#: src/catalog.c:327
+msgid "Close your session"
+msgstr "إنهاء جلستك"
+
+#: src/catalog.c:327
+msgid "leave logout log out sign out exit session"
+msgstr "خروج تسجيل الخروج إنهاء جلسة"
+
+#: src/display.c:161
+#, c-format
+msgid "pacmenu: cannot make a buffer of %dx%d\n"
+msgstr "pacmenu: تعذّر إنشاء مخزن مؤقت بحجم %dx%d\n"
+
+#: src/display.c:400
+#, c-format
+msgid "pacmenu: cannot connect to a Wayland compositor\n"
+msgstr "pacmenu: تعذّر الاتصال بمركّب Wayland\n"
+
+#: src/display.c:414
+#, c-format
+msgid "pacmenu: the compositor has no %s\n"
+msgstr "pacmenu: المركّب لا يملك %s\n"
+
+#: src/icons.c:277
+#, c-format
+msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "pacmenu: rsvg-convert غير مثبّت، لذلك لا تُعرض أيقونات SVG\n"
+
+#: src/main.c:52
+#, c-format
+msgid "pacmenu: cannot open %s: %s\n"
+msgstr "pacmenu: تعذّر فتح %s: %s\n"
+
+#: src/main.c:52
+msgid "there is no terminal"
+msgstr "لا توجد طرفية"
+
+#: src/main.c:52
+msgid "the command is too long"
+msgstr "الأمر طويل جدًا"
+
+#: src/main.c:56
+#, c-format
+msgid "pacmenu: cannot start %s\n"
+msgstr "pacmenu: تعذّر تشغيل %s\n"
+
+#: src/main.c:63 src/main.c:143
+#, c-format
+msgid "pacmenu: cannot write %s\n"
+msgstr "pacmenu: تعذّرت الكتابة إلى %s\n"
+
+#: src/main.c:150
+#, c-format
+msgid "Usage: %s [options]\n"
+msgstr "الاستخدام: %s [خيارات]\n"
+
+#: src/main.c:151
+msgid "  -C         high contrast: black and white\n"
+msgstr "  -C         تباين عالٍ: أبيض وأسود\n"
+
+#: src/main.c:152
+msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
+msgstr "  -t SCALE   حجم النص من 0.5 إلى 2.5 (الافتراضي 1)\n"
+
+#: src/main.c:153
+msgid "  -h         this help\n"
+msgstr "  -h         هذه المساعدة\n"
+
+#: src/main.c:154
+msgid ""
+"  --screenshot FILE [--size WxH] [--query TEXT]\n"
+"             draw the menu to a PNG file, without a compositor\n"
+msgstr ""
+"  --screenshot ملف [--size WxH] [--query نص]\n"
+"             يرسم القائمة في ملف PNG، بدون مركّب\n"
+
+#: src/main.c:156
+msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr "الإعدادات في pacmenu.conf: انظر pacmenu.conf في /usr/share/doc/pacmenu.\n"
+
+#: src/main.c:177
+#, c-format
+msgid "pacmenu: cannot use the language \"%s\"\n"
+msgstr "pacmenu: تعذّر استخدام اللغة \"%s\"\n"
+
+#: src/main.c:189
+#, c-format
+msgid "pacmenu: text size must be from %.1f to %.1f\n"
+msgstr "pacmenu: يجب أن يكون حجم النص بين %.1f و%.1f\n"
+
+#: src/main.c:198
+#, c-format
+msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
+msgstr "pacmenu: ‎--size هو العرضxالارتفاع، مثل 1920x1080\n"
+
+#: src/main.c:202
+#, c-format
+msgid "pacmenu: unknown option %s (try -h)\n"
+msgstr "pacmenu: خيار غير معروف %s (جرّب -h)\n"
+
+#: src/main.c:223
+#, c-format
+msgid "pacmenu: ignoring %s: it is not private to you\n"
+msgstr "pacmenu: تم تجاهل %s: ليس خاصًا بك\n"
+
+#: src/main.c:250
+#, c-format
+msgid "Logged in as %s."
+msgstr "تم تسجيل الدخول باسم %s."
+
+#: src/main.c:251
+msgid "Type to search. Page Down and Page Up change section."
+msgstr "اكتب للبحث. مفتاحا Page Down وPage Up يغيّران القسم."
+
+#: src/ui.c:87
+msgid "Essentials"
+msgstr "الأساسية"
+
+#: src/ui.c:91
+msgid "Used lately"
+msgstr "المستخدمة مؤخرًا"
+
+#: src/ui.c:99
+msgid "All apps, by kind"
+msgstr "كل التطبيقات حسب النوع"
+
+#: src/ui.c:114
+#, c-format
+msgid "Nothing found for \"%.60s\"."
+msgstr "لم يُعثر على شيء لـ \"%.60s\"."
+
+#: src/ui.c:116
+msgid "Try another word, like internet, music or downloads."
+msgstr "جرّب كلمة أخرى، مثل إنترنت أو موسيقى أو تنزيلات."
+
+#: src/ui.c:600 src/ui.c:809
+msgid "Back"
+msgstr "رجوع"
+
+#: src/ui.c:603
+#, c-format
+msgid "%d app"
+msgid_plural "%d apps"
+msgstr[0] "%d تطبيق"
+msgstr[1] "%d تطبيق"
+msgstr[2] "%d تطبيقان"
+msgstr[3] "%d تطبيقات"
+msgstr[4] "%d تطبيقًا"
+msgstr[5] "%d تطبيق"
+
+#: src/ui.c:607
+msgid "Folder"
+msgstr "مجلد"
+
+#: src/ui.c:607
+msgid "Session"
+msgstr "الجلسة"
+
+#: src/ui.c:671
+msgid "Search apps, folders and settings"
+msgstr "ابحث في التطبيقات والمجلدات والإعدادات"
+
+#. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
+#. * language's question marks. It is also what is said aloud.
+#: src/ui.c:717 src/ui.c:801
+#, c-format
+msgid "%s?"
+msgstr "%s؟"
+
+#: src/ui.c:730 src/ui.c:810
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: src/ui.c:803
+#, c-format
+msgid "Nothing found."
+msgstr "لم يُعثر على شيء."
+
+#: src/ui.c:803
+#, c-format
+msgid "%d result."
+msgid_plural "%d results."
+msgstr[0] "%d نتيجة."
+msgstr[1] "%d نتيجة."
+msgstr[2] "%d نتيجتان."
+msgstr[3] "%d نتائج."
+msgstr[4] "%d نتيجةً."
+msgstr[5] "%d نتيجة."
+
+#. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
+#: src/ui.c:806
+#, c-format
+msgid "%s."
+msgstr "%s."
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#, c-format
+msgid "%s: %s: cannot be read: %s\n"
+msgstr "%s: %s: تعذّرت قراءته: %s\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+msgid "not a regular file"
+msgstr "ليس ملفًا عاديًا"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+msgid "too large"
+msgstr "كبير جدًا"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+msgid "cannot be read"
+msgstr "لا يمكن قراءته"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#, c-format
+msgid "%s: %s: %s, ignored\n"
+msgstr "%s: %s: %s، تم تجاهله\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#, c-format
+msgid "%s: %s:%d: line too long, ignored\n"
+msgstr "%s: %s:%d: السطر طويل جدًا، تم تجاهله\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#, c-format
+msgid "%s: %s:%d: line has a NUL byte, ignored\n"
+msgstr "%s: %s:%d: السطر يحتوي على بايت NUL، تم تجاهله\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#, c-format
+msgid "%s: %s:%d: expected \"key = value\"\n"
+msgstr "%s: %s:%d: المتوقع \"مفتاح = قيمة\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#, c-format
+msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
+msgstr "%s: %s:%d: تم تجاهل \"%s = %s\"\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#, c-format
+msgid "%s: %s: too large, the rest is ignored\n"
+msgstr "%s: %s: كبير جدًا، يُتجاهل الباقي\n"
+
+#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#, c-format
+msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
+msgstr "%s: تعذّر الاتصال بخادم الكلام، لذا لن يُنطق شيء\n"
