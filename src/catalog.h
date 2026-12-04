@@ -38,10 +38,10 @@ typedef struct {
     uint8_t kind, group, action;
     bool terminal;          /* the app needs a terminal */
     bool confirm;           /* hard to undo: asks a second time */
-    uint8_t roles;          /* bit r: an app that can be the role r of catalog.c (a browser, a terminal...) */
+    uint16_t roles;         /* bit r: an app that can be the role r of catalog.c (a browser, a terminal...) */
 } Entry;
 
-#define APP_ROLES 5       /* browser, email, files, editor, terminal */
+#define APP_ROLES 10      /* the rows of app_roles in catalog.c */
 
 typedef struct {
     Entry entry[MAX_ENTRIES];
@@ -70,19 +70,27 @@ void catalog_add_folders(Catalog *c);
 void catalog_add_actions(Catalog *c, const Settings *s);
 /* The person's choices of apps (~/.config/mimeapps.list). */
 void catalog_read_defaults(Catalog *c);
+/* Whether opening it is written down: not an action, and not an "exec COMMAND" tile. */
+bool catalog_remembered(const Entry *e);
 /* How many times each was opened. */
 void catalog_apply_usage(Catalog *c, const Usage *u);
 
 /* The index of an entry by id, or -1. */
 int catalog_find(const Catalog *c, const char *id);
-/* The entry for a role: "browser", "email", "files", "editor", "terminal" (the person's choice,
+/* The entry for a role: "browser", "email", "files", "texteditor", "terminal", "presentation", "spreadsheet",
+ * "wordprocessor", "photomanager", "mediaplayer" (the person's choice,
  * else the most used, else the first by name); "home", "documents", "downloads", "pictures",
  * "music", "videos", "desktop"; an action ("lock"); or a .desktop id. -1 if there is none. */
 int catalog_role(const Catalog *c, const char *role);
 
-/* The entries named by a comma-separated list of roles and ids, without repeats; those that do not
- * exist here are left out. Returns how many (at most max). */
-int catalog_pick(const Catalog *c, const char *list, uint16_t *out, int max);
+/* Adds an entry for each "exec COMMAND" among the settings' essentials. */
+void catalog_add_commands(Catalog *c, const Settings *s);
+
+/* The entries the settings' essentials name, in order, without repeats; those that do not exist here are
+ * left out. An item is a role or id (see catalog_role), "auto" (the most used app not yet chosen),
+ * "auto KIND" (the most used of a role, or of a kind of app: "internet", "games"...) or "exec COMMAND".
+ * Returns how many (at most max). */
+int catalog_pick(const Catalog *c, const Settings *s, uint16_t *out, int max);
 /* The most opened entries (apps and folders) opened at least RECENT_MIN_USES times and not in
  * skip[0..skip_count). */
 int catalog_recent(const Catalog *c, const uint16_t *skip, int skip_count, uint16_t *out, int max);

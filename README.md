@@ -16,7 +16,8 @@ More in [features](docs/features.md).
 ## Build and run
 
 Needs `wayland`, `wayland-protocols`, `cairo`, `freetype2`, `xkbcommon`, `fontconfig`, `harfbuzz` and `fribidi`,
-and [pacommon](https://github.com/pedroac/pacommon) cloned next to it (`../pacommon`).
+and [pacommon](https://github.com/pedroac/pacommon): the submodule (`git submodule update --init`) or a clone
+next to this folder (`../pacommon`).
 The compositor needs `wlr-layer-shell`.
 
     make

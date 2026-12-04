@@ -12,7 +12,8 @@ make sanitize # the same under AddressSanitizer and UBSan
 
 - Before writing code against a library or protocol, read [../pacommon/docs/apis.md](../pacommon/docs/apis.md)
   and the headers of the installed version.
-- Shared code is in `../pacommon`; change it there, and run this tool's tests afterwards.
+- Shared code is in `../pacommon`; change it there, and run this tool's tests afterwards with
+  `make PACOMMON=../pacommon test` (after `make clean`): by default the `./pacommon` submodule is built.
 - `ui.c` has no Wayland in it: look at what you changed with `--screenshot`, and say you did.
 - Keep README.md lean and true: update it, the example `pacmenu.conf` and `docs/` with the change.
   `make test` fails if `pacmenu.conf` and `settings.c` disagree about an option.

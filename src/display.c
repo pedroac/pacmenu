@@ -357,7 +357,9 @@ static void ptr_motion(void *data, struct wl_pointer *p, uint32_t time, wl_fixed
 static void ptr_button(void *data, struct wl_pointer *p, uint32_t serial, uint32_t time, uint32_t button, uint32_t state) {
     (void)p; (void)serial; (void)time;
     Display *d = data;
-    if (button == BTN_LEFT && state == WL_POINTER_BUTTON_STATE_PRESSED) d->h.button(d->data, d->pointer_x, d->pointer_y);
+    if (button != BTN_LEFT) return;
+    if (state == WL_POINTER_BUTTON_STATE_PRESSED) d->h.button(d->data, d->pointer_x, d->pointer_y);
+    else if (d->h.release) d->h.release(d->data);
 }
 static void ptr_axis(void *data, struct wl_pointer *p, uint32_t time, uint32_t axis, wl_fixed_t value) {
     (void)p; (void)time;
@@ -454,7 +456,7 @@ Display *display_open(const DisplayHandlers *handlers, void *data) {
     zwlr_layer_surface_v1_add_listener(d->layer, &layer_listener, d);
     zwlr_layer_surface_v1_set_anchor(d->layer, ZWLR_LAYER_SURFACE_V1_ANCHOR_TOP | ZWLR_LAYER_SURFACE_V1_ANCHOR_BOTTOM |
                                                ZWLR_LAYER_SURFACE_V1_ANCHOR_LEFT | ZWLR_LAYER_SURFACE_V1_ANCHOR_RIGHT);
-    zwlr_layer_surface_v1_set_exclusive_zone(d->layer, -1);       /* over the bars, not beside them */
+    zwlr_layer_surface_v1_set_exclusive_zone(d->layer, 0);        /* in the working area: beside the bars, not over them */
     zwlr_layer_surface_v1_set_keyboard_interactivity(d->layer, ZWLR_LAYER_SURFACE_V1_KEYBOARD_INTERACTIVITY_EXCLUSIVE);
     wl_surface_commit(d->surface);
     wl_display_roundtrip(d->display);

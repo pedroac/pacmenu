@@ -1,7 +1,8 @@
 # The code shared by the pac tools (config_file, field, palette, ...)
-PACOMMON ?= ../pacommon
+# The code shared by the pac tools: the ./pacommon submodule, else a pacommon next to this tool.
+PACOMMON ?= $(patsubst %/pac.mk,%,$(firstword $(wildcard pacommon/pac.mk ../pacommon/pac.mk)))
 ifeq ($(wildcard $(PACOMMON)/pac.mk),)
-$(error pacommon is not at $(PACOMMON): clone it next to pacmenu, or set PACOMMON=path/to/pacommon)
+$(error pacommon not found: run `git submodule update --init`, clone it next to this tool, or set PACOMMON=path/to/pacommon)
 endif
 include $(PACOMMON)/pac.mk
 
@@ -32,7 +33,7 @@ ALL_LDFLAGS := $(LDFLAGS) -Wl,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -W
 ALL_LIBS := $(LDLIBS) $(shell pkg-config --libs $(PKGS)) -lm
 
 WL_PROTOCOLS = $(shell pkg-config --variable=pkgdatadir wayland-protocols)
-PROTOCOLS = protocol/wlr-layer-shell-unstable-v1.xml \
+PROTOCOLS = $(PACOMMON)/protocol/wlr-layer-shell-unstable-v1.xml \
             $(WL_PROTOCOLS)/stable/xdg-shell/xdg-shell.xml \
             $(WL_PROTOCOLS)/stable/viewporter/viewporter.xml \
             $(WL_PROTOCOLS)/staging/fractional-scale/fractional-scale-v1.xml \
@@ -44,7 +45,7 @@ PROTO_HEADERS = $(PROTO_NAMES:%=build/%-client-protocol.h)
 PROTO_OBJS = $(PROTO_NAMES:%=build/%-client-protocol.o)
 
 SRCS = $(wildcard src/*.c)
-COMMON_SRCS = $(addprefix $(PACOMMON)/src/,atomic_file.c config_file.c field.c fontfind.c language.c palette.c speech.c textdraw.c textinput.c textinput_wayland.c textlayout.c utf8.c)
+COMMON_SRCS = $(addprefix $(PACOMMON)/src/,atomic_file.c config_file.c field.c fontfind.c language.c palette.c speech.c textdraw.c textinput.c textinput_wayland.c textlayout.c utf8.c fcfont.c icon_theme.c paths.c)
 COMMON_OBJS = $(COMMON_SRCS:$(PACOMMON)/src/%.c=build/pacommon_%.o)
 OBJS = $(SRCS:src/%.c=build/%.o) $(PROTO_OBJS) $(COMMON_OBJS)
 TARGET = pacmenu
@@ -97,7 +98,7 @@ mo: $(MOS)
 pot:
 	xgettext --from-code=UTF-8 --language=C --keyword=_ --keyword=N_ --add-comments=TRANSLATORS: \
 	    --package-name=pacmenu --copyright-holder='the pacmenu authors' -o po/pacmenu.pot \
-	    src/*.c $(PACOMMON)/src/config_file.c $(PACOMMON)/src/speech.c
+	    src/*.c $(PACOMMON)/src/config_file.c $(PACOMMON)/src/icon_theme.c $(PACOMMON)/src/speech.c
 	for po in $(POS); do msgmerge --update --backup=none $$po po/pacmenu.pot; done
 
 # The tests again under AddressSanitizer and UBSan.

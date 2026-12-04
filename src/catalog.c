@@ -98,8 +98,13 @@ static const struct { const char *role, *mime, *category; } app_roles[] = {
     { "browser", "x-scheme-handler/http", "WebBrowser" },
     { "email", "x-scheme-handler/mailto", "Email" },
     { "files", "inode/directory", "FileManager" },
-    { "editor", "text/plain", "TextEditor" },
+    { "texteditor", "text/plain", "TextEditor" },
     { "terminal", NULL, "TerminalEmulator" },
+    { "presentation", "application/vnd.oasis.opendocument.presentation", "Presentation" },
+    { "spreadsheet", "application/vnd.oasis.opendocument.spreadsheet", "Spreadsheet" },
+    { "wordprocessor", "application/vnd.oasis.opendocument.text", "WordProcessor" },
+    { "photomanager", NULL, "Photography" },    /* image/jpeg names the viewer, not this */
+    { "mediaplayer", "video/mp4", "Player" },
 };
 _Static_assert(sizeof app_roles / sizeof *app_roles == APP_ROLES, "APP_ROLES in catalog.h is the number of rows above");
 
@@ -189,9 +194,9 @@ bool catalog_add_desktop(Catalog *c, const char *id, char *text, const DesktopLa
     if (!desktop_command(d.exec, command, sizeof command)) return false;
 
     Group g = catalog_group_of(d.categories);
-    uint8_t roles = 0;
+    uint16_t roles = 0;
     for (int r = 0; r < APP_ROLES; r++)
-        if (desktop_has_item(d.categories, app_roles[r].category)) roles |= (uint8_t)(1u << r);
+        if (desktop_has_item(d.categories, app_roles[r].category)) roles |= (uint16_t)(1u << r);
     char desc[96], other[2048] = "";
     size_t n = 0;
     describe(&d, g, desc, sizeof desc);
@@ -319,6 +324,27 @@ void catalog_add_folders(Catalog *c) {
     }
 }
 
+/* What logs out when the settings name nothing: the first of these found on PATH. hyprshutdown
+ * only ends Hyprland, so it counts only there. */
+static const struct { const char *program, *only_with; } logouts[] = {
+    { "pacout", NULL }, { "hyprshutdown", "HYPRLAND_INSTANCE_SIGNATURE" }, { "wlogout", NULL }, { "wleave", NULL },
+};
+
+/* With none of them: the compositor's own way out, else logind's for this session only (not the
+ * person's other sessions). The shell, not this program, looks at the variables that say so. */
+#define LOGOUT_FALLBACK \
+    "if [ -n \"$SWAYSOCK\" ]; then swaymsg exit; " \
+    "elif [ -n \"$HYPRLAND_INSTANCE_SIGNATURE\" ]; then hyprctl dispatch exit; " \
+    "else loginctl terminate-session \"$XDG_SESSION_ID\"; fi"
+
+static const char *default_logout(void) {
+    for (size_t i = 0; i < sizeof logouts / sizeof *logouts; i++) {
+        const char *need = logouts[i].only_with ? getenv(logouts[i].only_with) : "";
+        if (need && (!logouts[i].only_with || need[0]) && launch_has(logouts[i].program)) return logouts[i].program;
+    }
+    return LOGOUT_FALLBACK;
+}
+
 void catalog_add_actions(Catalog *c, const Settings *s) {
     static const struct {
         const char *key, *name, *desc, *icon, *words; Action action; bool confirm;
@@ -326,7 +352,7 @@ void catalog_add_actions(Catalog *c, const Settings *s) {
         { "lock", N_("Lock"), N_("Lock the screen"), "system-lock-screen", N_("lock screen secure away"), ACTION_LOCK, false },
         { "logout", N_("Leave"), N_("Close your session"), "system-log-out", N_("leave logout log out sign out exit session"), ACTION_LOGOUT, true },
     };
-    const char *commands[] = { s->lock_command, s->logout_command };
+    const char *commands[] = { s->lock_command, s->logout_command[0] ? s->logout_command : default_logout() };
     for (size_t i = 0; i < sizeof acts / sizeof *acts; i++) {
         char id[32];
         snprintf(id, sizeof id, "action:%s", acts[i].key);
@@ -371,15 +397,27 @@ void catalog_read_defaults(Catalog *c) {
     fclose(f);
 }
 
+bool catalog_remembered(const Entry *e) {
+    return e->kind != KIND_ACTION && strncmp(e->id, "exec:", 5) != 0;    /* a command line may hold a secret */
+}
+
 void catalog_apply_usage(Catalog *c, const Usage *u) {
-    for (int i = 0; i < c->count; i++) c->entry[i].uses = usage_get(u, c->entry[i].id);
+    for (int i = 0; i < c->count; i++)
+        c->entry[i].uses = catalog_remembered(&c->entry[i]) ? usage_get(u, c->entry[i].id) : 0;
 }
 
 /* ---- finding ---- */
 
+/* The index of a role by its name, or -1. */
+static int role_index(const char *name) {
+    for (int r = 0; r < APP_ROLES; r++)
+        if (strcmp(name, app_roles[r].role) == 0) return r;
+    return -1;
+}
+
 int catalog_role(const Catalog *c, const char *role) {
-    for (int r = 0; r < APP_ROLES; r++) {
-        if (strcmp(role, app_roles[r].role) != 0) continue;
+    int r = role_index(role);
+    if (r >= 0) {
         int found = catalog_find(c, c->default_app[r]);
         if (c->default_app[r][0] && found >= 0) return found;
         /* No choice made: the most used, else the first by name, of the apps of that kind. */
@@ -408,20 +446,78 @@ static bool contains(const uint16_t *list, int count, int value) {
     return false;
 }
 
-int catalog_pick(const Catalog *c, const char *list, uint16_t *out, int max) {
+/* The words that name a kind of app in "auto KIND", in the order of Group. */
+static const char *const group_keys[GROUP_COUNT] = {
+    "internet", "office", "media", "pictures", "games", "programming", "learning", "settings", "system", "tools", "other",
+};
+
+static bool better(const Catalog *c, int i, int best) {
+    if (best < 0 || c->entry[i].uses > c->entry[best].uses) return true;
+    return c->entry[i].uses == c->entry[best].uses && strcmp(c->entry[i].name_f, c->entry[best].name_f) < 0;
+}
+
+/* The most used app of a role or kind (any app if `kind` is empty) that is not in out[0..n). */
+static int pick_auto(const Catalog *c, const char *kind, const uint16_t *out, int n) {
+    int role, group = -1, best = -1;
+    role = role_index(kind);
+    for (int g = 0; g < GROUP_COUNT; g++)
+        if (strcmp(kind, group_keys[g]) == 0) group = g;
+    if (kind[0] && role < 0 && group < 0) return -1;
+    if (role >= 0) {                                    /* the person's choice first */
+        int i = catalog_role(c, kind);
+        if (i >= 0 && !contains(out, n, i)) return i;
+    }
+    for (int i = 0; i < c->count; i++) {
+        const Entry *e = &c->entry[i];
+        if (e->kind != KIND_APP || contains(out, n, i)) continue;
+        if (kind[0] && !(role >= 0 && (e->roles & (1u << role))) && !(group >= 0 && e->group == group)) continue;
+        if (!kind[0] && e->uses == 0) continue;
+        if (better(c, i, best)) best = i;
+    }
+    return best;
+}
+
+static void exec_id(const char *command, char *id, size_t size) {
+    snprintf(id, size, "exec:%s", command);
+}
+
+void catalog_add_commands(Catalog *c, const Settings *s) {
+    for (int i = 0; i < s->essentials_count; i++) {
+        const char *item = s->essentials[i];
+        if (strncmp(item, "exec ", 5) != 0) continue;
+        const char *command = item + 5;
+        while (*command == ' ') command++;
+        if (!*command) continue;
+        char id[ESSENTIAL_LEN + 8], program[96];
+        exec_id(command, id, sizeof id);
+        snprintf(program, sizeof program, "%s", command);
+        program[strcspn(program, " \t")] = '\0';
+        const char *slash = strrchr(program, '/');
+        const char *name = slash && slash[1] ? slash + 1 : program;
+        Entry e = { .id = id, .name = name, .desc = command, .icon = name, .command = command,
+                    .kind = KIND_APP, .group = GROUP_NONE };
+        catalog_add(c, &e, command);
+    }
+}
+
+int catalog_pick(const Catalog *c, const Settings *s, uint16_t *out, int max) {
     int n = 0;
-    for (const char *p = list; *p && n < max;) {
-        size_t len = strcspn(p, ",");
-        char role[128];
-        const char *s = p;
-        size_t l = len;
-        while (l > 0 && *s == ' ') s++, l--;
-        while (l > 0 && s[l - 1] == ' ') l--;
-        p += len + (p[len] ? 1 : 0);
-        if (l == 0 || l >= sizeof role) continue;
-        memcpy(role, s, l);
-        role[l] = '\0';
-        int i = catalog_role(c, role);
+    for (int k = 0; k < s->essentials_count && n < max; k++) {
+        const char *item = s->essentials[k];
+        int i;
+        if (strncmp(item, "exec ", 5) == 0) {
+            const char *command = item + 5;
+            while (*command == ' ') command++;
+            char id[ESSENTIAL_LEN + 8];
+            exec_id(command, id, sizeof id);
+            i = catalog_find(c, id);
+        } else if (strncmp(item, "auto", 4) == 0 && (item[4] == '\0' || item[4] == ' ')) {
+            const char *kind = item + 4;
+            while (*kind == ' ') kind++;
+            i = pick_auto(c, kind, out, n);
+        } else {
+            i = catalog_role(c, item);
+        }
         if (i >= 0 && !contains(out, n, i)) out[n++] = (uint16_t)i;
     }
     return n;

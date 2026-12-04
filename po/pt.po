@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pacmenu 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 17:05+0000\n"
+"POT-Creation-Date: 2026-12-04 00:53+0000\n"
 "PO-Revision-Date: 2026-11-18 00:00+0000\n"
 "Last-Translator: machine translation, not reviewed\n"
 "Language-Team: Portuguese\n"
@@ -237,115 +237,108 @@ msgstr "dicionário palavras"
 msgid "maps places"
 msgstr "mapas locais"
 
-#: src/catalog.c:296
+#: src/catalog.c:301
 msgid "folder folders"
 msgstr "pasta pastas"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "Your documents"
 msgstr "Os seus documentos"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "documents files papers text letters"
 msgstr "documentos ficheiros papéis texto cartas"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "Files from the internet"
 msgstr "Ficheiros da internet"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "downloads download files"
 msgstr "transferências descargas ficheiros"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "Photos and images"
 msgstr "Fotografias e imagens"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "pictures images photos pics"
 msgstr "imagens fotografias fotos"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "Songs and audio"
 msgstr "Canções e áudio"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "music songs audio sound"
 msgstr "música canções áudio som"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "Movies and clips"
 msgstr "Filmes e vídeos"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "videos movies films clips"
 msgstr "vídeos filmes clipes"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "Files on your desktop"
 msgstr "Ficheiros no seu ambiente de trabalho"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "desktop"
 msgstr "ambiente de trabalho secretária"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Home"
 msgstr "Pasta pessoal"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Your personal folder"
 msgstr "A sua pasta pessoal"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "home files personal documents"
 msgstr "pessoal início ficheiros documentos"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock"
 msgstr "Bloquear"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock the screen"
 msgstr "Bloquear o ecrã"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "lock screen secure away"
 msgstr "bloquear ecrã segurança ausente"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Leave"
 msgstr "Sair"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Close your session"
 msgstr "Terminar a sessão"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "leave logout log out sign out exit session"
 msgstr "sair terminar sessão fim da sessão"
 
-#: src/display.c:161
+#: src/display.c:164
 #, c-format
 msgid "pacmenu: cannot make a buffer of %dx%d\n"
 msgstr "pacmenu: não foi possível criar um buffer de %dx%d\n"
 
-#: src/display.c:400
+#: src/display.c:430
 #, c-format
 msgid "pacmenu: cannot connect to a Wayland compositor\n"
 msgstr "pacmenu: não foi possível ligar a um compositor Wayland\n"
 
-#: src/display.c:414
+#: src/display.c:444
 #, c-format
 msgid "pacmenu: the compositor has no %s\n"
 msgstr "pacmenu: o compositor não tem %s\n"
-
-#: src/icons.c:277
-#, c-format
-msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
-msgstr ""
-"pacmenu: o rsvg-convert não está instalado, por isso os ícones SVG não são "
-"mostrados\n"
 
 #: src/main.c:52
 #, c-format
@@ -365,29 +358,29 @@ msgstr "o comando é demasiado longo"
 msgid "pacmenu: cannot start %s\n"
 msgstr "pacmenu: não foi possível iniciar %s\n"
 
-#: src/main.c:63 src/main.c:143
+#: src/main.c:63 src/main.c:161
 #, c-format
 msgid "pacmenu: cannot write %s\n"
 msgstr "pacmenu: não foi possível escrever %s\n"
 
-#: src/main.c:150
+#: src/main.c:168
 #, c-format
 msgid "Usage: %s [options]\n"
 msgstr "Utilização: %s [opções]\n"
 
-#: src/main.c:151
+#: src/main.c:169
 msgid "  -C         high contrast: black and white\n"
 msgstr "  -C         alto contraste: preto e branco\n"
 
-#: src/main.c:152
+#: src/main.c:170
 msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
 msgstr "  -t ESCALA  tamanho do texto, de 0.5 a 2.5 (predefinição 1)\n"
 
-#: src/main.c:153
+#: src/main.c:171
 msgid "  -h         this help\n"
 msgstr "  -h         esta ajuda\n"
 
-#: src/main.c:154
+#: src/main.c:172
 msgid ""
 "  --screenshot FILE [--size WxH] [--query TEXT]\n"
 "             draw the menu to a PNG file, without a compositor\n"
@@ -395,108 +388,108 @@ msgstr ""
 "  --screenshot FICHEIRO [--size LxA] [--query TEXTO]\n"
 "             desenha o menu num ficheiro PNG, sem compositor\n"
 
-#: src/main.c:156
+#: src/main.c:174
 msgid ""
 "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
 msgstr ""
 "As definições estão em pacmenu.conf: veja pacmenu.conf em /usr/share/doc/"
 "pacmenu.\n"
 
-#: src/main.c:177
+#: src/main.c:195
 #, c-format
 msgid "pacmenu: cannot use the language \"%s\"\n"
 msgstr "pacmenu: não foi possível usar o idioma \"%s\"\n"
 
-#: src/main.c:189
+#: src/main.c:207
 #, c-format
 msgid "pacmenu: text size must be from %.1f to %.1f\n"
 msgstr "pacmenu: o tamanho do texto tem de ser de %.1f a %.1f\n"
 
-#: src/main.c:198
+#: src/main.c:216
 #, c-format
 msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
 msgstr "pacmenu: --size é LARGURAxALTURA, como 1920x1080\n"
 
-#: src/main.c:202
+#: src/main.c:220
 #, c-format
 msgid "pacmenu: unknown option %s (try -h)\n"
 msgstr "pacmenu: opção desconhecida %s (experimente -h)\n"
 
-#: src/main.c:223
+#: src/main.c:242
 #, c-format
 msgid "pacmenu: ignoring %s: it is not private to you\n"
 msgstr "pacmenu: a ignorar %s: não é privado do utilizador\n"
 
-#: src/main.c:250
+#: src/main.c:272
 #, c-format
 msgid "Logged in as %s."
 msgstr "Sessão iniciada como %s."
 
-#: src/main.c:251
+#: src/main.c:273
 msgid "Type to search. Page Down and Page Up change section."
 msgstr "Escreva para pesquisar. Página abaixo e página acima mudam de secção."
 
-#: src/ui.c:87
+#: src/ui.c:108
 msgid "Essentials"
 msgstr "Essenciais"
 
-#: src/ui.c:91
+#: src/ui.c:112
 msgid "Used lately"
 msgstr "Usados recentemente"
 
-#: src/ui.c:99
+#: src/ui.c:120
 msgid "All apps, by kind"
 msgstr "Todas as aplicações, por tipo"
 
-#: src/ui.c:114
+#: src/ui.c:135
 #, c-format
 msgid "Nothing found for \"%.60s\"."
 msgstr "Nada encontrado para \"%.60s\"."
 
-#: src/ui.c:116
+#: src/ui.c:137
 msgid "Try another word, like internet, music or downloads."
 msgstr "Experimente outra palavra, como internet, música ou transferências."
 
-#: src/ui.c:600 src/ui.c:809
+#: src/ui.c:728 src/ui.c:965
 msgid "Back"
 msgstr "Voltar"
 
-#: src/ui.c:603
+#: src/ui.c:731
 #, c-format
 msgid "%d app"
 msgid_plural "%d apps"
 msgstr[0] "%d aplicação"
 msgstr[1] "%d aplicações"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Folder"
 msgstr "Pasta"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Session"
 msgstr "Sessão"
 
-#: src/ui.c:671
+#: src/ui.c:804
 msgid "Search apps, folders and settings"
 msgstr "Pesquisar aplicações, pastas e definições"
 
 #. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
 #. * language's question marks. It is also what is said aloud.
-#: src/ui.c:717 src/ui.c:801
+#: src/ui.c:871 src/ui.c:957
 #, c-format
 msgid "%s?"
 msgstr "%s?"
 
-#: src/ui.c:730 src/ui.c:810
+#: src/ui.c:884 src/ui.c:966
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "Nothing found."
 msgstr "Nada encontrado."
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "%d result."
 msgid_plural "%d results."
@@ -504,59 +497,66 @@ msgstr[0] "%d resultado."
 msgstr[1] "%d resultados."
 
 #. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
-#: src/ui.c:806
+#: src/ui.c:962
 #, c-format
 msgid "%s."
 msgstr "%s."
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#: pacommon/src/config_file.c:83
 #, c-format
 msgid "%s: %s: cannot be read: %s\n"
 msgstr "%s: %s: não pode ser lido: %s\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+#: pacommon/src/config_file.c:88
 msgid "not a regular file"
 msgstr "não é um ficheiro normal"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+#: pacommon/src/config_file.c:89
 msgid "too large"
 msgstr "demasiado grande"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+#: pacommon/src/config_file.c:92
 msgid "cannot be read"
 msgstr "não pode ser lido"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#: pacommon/src/config_file.c:93
 #, c-format
 msgid "%s: %s: %s, ignored\n"
 msgstr "%s: %s: %s, ignorado\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#: pacommon/src/config_file.c:105
 #, c-format
 msgid "%s: %s:%d: line too long, ignored\n"
 msgstr "%s: %s:%d: linha demasiado longa, ignorada\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#: pacommon/src/config_file.c:106
 #, c-format
 msgid "%s: %s:%d: line has a NUL byte, ignored\n"
 msgstr "%s: %s:%d: a linha tem um byte NUL, ignorada\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#: pacommon/src/config_file.c:118
 #, c-format
 msgid "%s: %s:%d: expected \"key = value\"\n"
 msgstr "%s: %s:%d: esperava-se \"chave = valor\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#: pacommon/src/config_file.c:126
 #, c-format
 msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
 msgstr "%s: %s:%d: a ignorar \"%s = %s\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#: pacommon/src/config_file.c:132
 #, c-format
 msgid "%s: %s: too large, the rest is ignored\n"
 msgstr "%s: %s: demasiado grande, o resto é ignorado\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#: pacommon/src/icon_theme.c:307
+#, c-format
+msgid "%s: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr ""
+"%s: o rsvg-convert não está instalado, por isso os ícones SVG não são "
+"mostrados\n"
+
+#: pacommon/src/speech.c:60
 #, c-format
 msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
 msgstr ""

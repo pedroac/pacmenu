@@ -29,5 +29,6 @@ keys, scrolling, the cursor shape, HiDPI (fractional scale), other distributions
 ## Known issues
 
 - **Hyprland: Leave does not log out**, it only exits the menu. Found by Pedro Amaral Couto; the default
-  `logout_command` runs `hyprctl dispatch exit` there, and the cause is not found yet. Until it is, set
+  `logout_command` ran `hyprctl dispatch exit` there, and the cause is not found yet. That is still the
+  fallback when none of pacout, hyprshutdown, wlogout and wleave is installed. If it happens, set
   `logout_command` in `pacmenu.conf` to what works on your setup. On sway, Leave was tried and not reported as a problem.

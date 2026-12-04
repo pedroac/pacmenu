@@ -60,6 +60,8 @@ typedef struct {
     double k;                   /* sizes are designed at k = 1 */
     double panel_x, panel_y, panel_w, panel_h;
     double body_x, body_y, body_w, body_h, content_h, scroll;
+    bool bar_drag;              /* the scrollbar is being dragged, taken bar_grab below the top of its thumb */
+    double bar_grab;
     double search_y, search_h;  /* the search box: as wide as the body */
     Cell cell[UI_MAX_CELLS];
     int cell_count;
@@ -111,6 +113,8 @@ UiResult ui_key(Ui *ui, uint32_t keysym, const char *text, bool ctrl, bool shift
 /* The pointer, in logical pixels of the window. */
 UiResult ui_motion(Ui *ui, double x, double y);
 UiResult ui_click(Ui *ui, double x, double y);
+/* The left button came up: ends the dragging of the scrollbar. */
+void ui_release(Ui *ui);
 UiResult ui_scroll(Ui *ui, double dy);
 /* True if the pointer is over something that can be clicked, for the cursor's shape. */
 bool ui_clickable(const Ui *ui, double x, double y);

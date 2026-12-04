@@ -4,8 +4,8 @@
 #include <stdio.h>
 #include <string.h>
 #include <xkbcommon/xkbcommon-keysyms.h>
-#include "fonts.h"
-#include "icons.h"
+#include "fcfont.h"
+#include "icon_theme.h"
 #include "palette.h"
 #include "textdraw.h"
 #include "utf8.h"
@@ -31,7 +31,27 @@ static const PacPalette *pal(const Ui *ui) { return ui->set->high_contrast ? &PA
 /* The color of what is selected: blue (Okabe-Ito's sky blue), and also an outline, so it does
  * not depend on color alone (principle 33). */
 static PacColor accent(const Ui *ui) {
-    return ui->set->high_contrast ? (PacColor){ 1, 1, 1 } : (PacColor){ 0.34, 0.71, 0.91 };
+    return ui->set->high_contrast ? (PacColor){ 0.45, 0.75, 1.0 } : (PacColor){ 0.55, 0.74, 1.0 };
+}
+
+/* The colors of paconf's windows, so that the menu looks like them: a near-black panel, cards a little
+ * lighter, lighter again under the pointer. */
+typedef struct { PacColor bg, card, hover, rule, dim; } Look;
+
+static PacColor mix(PacColor a, PacColor b, double t) {
+    return (PacColor){ a.r + (b.r - a.r) * t, a.g + (b.g - a.g) * t, a.b + (b.b - a.b) * t };
+}
+
+static Look look(const Ui *ui) {
+    const PacPalette *p = pal(ui);
+    bool high = ui->set->high_contrast;
+    return (Look){
+        .bg = high ? p->background : (PacColor){ 0.045, 0.045, 0.06 },
+        .card = mix(p->background, p->text, high ? 0 : 0.10),
+        .hover = mix(p->background, p->text, high ? 0.18 : 0.16),
+        .rule = high ? p->rule : (PacColor){ 0.52, 0.53, 0.58 },
+        .dim = high ? p->dim : (PacColor){ 0.78, 0.79, 0.83 },
+    };
 }
 
 /* ---- the state ---- */
@@ -235,7 +255,7 @@ void ui_init(Ui *ui, const Catalog *cat, const Settings *set) {
     fonts_pick_symbols(ui->text_font, ui->symbol_font, sizeof ui->symbol_font);
     ui->width = 1280;
     ui->height = 720;
-    ui->essentials_count = catalog_pick(cat, set->essentials, ui->essentials, MAX_ESSENTIALS);
+    ui->essentials_count = catalog_pick(cat, set, ui->essentials, MAX_ESSENTIALS);
     ui->recent_count = catalog_recent(cat, ui->essentials, ui->essentials_count, ui->recent, MAX_RECENT);
     relayout(ui);
 }
@@ -447,7 +467,29 @@ static int cell_at(const Ui *ui, double x, double y) {
 
 bool ui_clickable(const Ui *ui, double x, double y) { return cell_at(ui, x, y) >= 0; }
 
+/* The scrollbar's thumb: its top and height, and the left edge of the part that takes the pointer (wider than what is drawn). */
+static bool bar_geometry(const Ui *ui, double *at, double *bar, double *x0) {
+    if (ui->content_h <= ui->body_h || ui->body_h <= 0) return false;
+    double k = ui->k;
+    *bar = ui->body_h * ui->body_h / ui->content_h;
+    *at = (ui->body_h - *bar) * ui->scroll / (ui->content_h - ui->body_h);
+    *x0 = (ui->rtl ? ui->body_x - 13 * k : ui->body_x + ui->body_w + 8 * k) - 6 * k;
+    return true;
+}
+
+/* Puts the thumb's top at y. */
+static UiResult bar_to(Ui *ui, double y) {
+    double at, bar, x0, old = ui->scroll, room;
+    if (!bar_geometry(ui, &at, &bar, &x0) || (room = ui->body_h - bar) <= 0) return UI_IDLE;
+    ui->scroll = (y - ui->bar_grab - ui->body_y) / room * (ui->content_h - ui->body_h);
+    clamp_scroll(ui);
+    return ui->scroll != old ? UI_REDRAW : UI_IDLE;
+}
+
+void ui_release(Ui *ui) { ui->bar_drag = false; }
+
 UiResult ui_motion(Ui *ui, double x, double y) {
+    if (ui->bar_drag) return bar_to(ui, y);
     int at = cell_at(ui, x, y);
     if (at < 0 || at == ui->sel) return UI_IDLE;
     ui->sel = at;
@@ -455,6 +497,12 @@ UiResult ui_motion(Ui *ui, double x, double y) {
 }
 
 UiResult ui_click(Ui *ui, double x, double y) {
+    double top, bar, x0;
+    if (bar_geometry(ui, &top, &bar, &x0) && x >= x0 && x < x0 + 18 * ui->k && y >= ui->body_y && y < ui->body_y + ui->body_h) {
+        ui->bar_drag = true;
+        ui->bar_grab = y >= ui->body_y + top && y < ui->body_y + top + bar ? y - ui->body_y - top : bar / 2;   /* on the track: the thumb comes to the pointer */
+        return bar_to(ui, y);
+    }
     int at = cell_at(ui, x, y);
     if (at >= 0) return activate(ui, at);
     bool inside = x >= ui->panel_x && x < ui->panel_x + ui->panel_w && y >= ui->panel_y && y < ui->panel_y + ui->panel_h;
@@ -473,6 +521,15 @@ UiResult ui_scroll(Ui *ui, double dy) {
 static void rect(cairo_t *cr, double x, double y, double w, double h) {
     cairo_new_path(cr);
     cairo_rectangle(cr, x, y, w, h);
+}
+
+static void rrect(cairo_t *cr, double x, double y, double w, double h, double r) {
+    cairo_new_path(cr);
+    cairo_arc(cr, x + w - r, y + r, r, -M_PI / 2, 0);
+    cairo_arc(cr, x + w - r, y + h - r, r, 0, M_PI / 2);
+    cairo_arc(cr, x + r, y + h - r, r, M_PI / 2, M_PI);
+    cairo_arc(cr, x + r, y + r, r, M_PI, 3 * M_PI / 2);
+    cairo_close_path(cr);
 }
 
 static void color(cairo_t *cr, PacColor c, double alpha) { cairo_set_source_rgba(cr, c.r, c.g, c.b, alpha); }
@@ -636,28 +693,34 @@ static void draw_letter(cairo_t *cr, const Ui *ui, const char *name, double x, d
     text_at(cr, x + (size - pac_font_width(cr, letter)) / 2, y + size / 2, letter);
 }
 
-/* The background of a cell, and the mark of the one with the focus. */
-static void draw_frame(cairo_t *cr, const Ui *ui, double x, double y, double w, double h, bool selected) {
-    const PacPalette *p = pal(ui);
+/* The background of a cell: a card, lighter under the pointer, and a ring in the accent color on the one
+ * with the focus. A cell that can lose the person's work (Leave) turns red only when it has the focus or the pointer. */
+static void draw_frame(cairo_t *cr, const Ui *ui, double x, double y, double w, double h, bool selected, bool danger) {
+    Look l = look(ui);
     double k = ui->k;
-    rect(cr, x, y, w, h);
+    PacColor err = pal(ui)->error;
+    danger = danger && selected;
+    rrect(cr, x, y, w, h, 8 * k);
+    color(cr, danger ? mix(selected ? l.hover : l.card, err, 0.22) : selected ? l.hover : l.card, 1);
+    cairo_fill(cr);
     if (selected) {
-        PacColor a = accent(ui);
-        color(cr, a, ui->set->high_contrast ? 0.18 : 0.22);
-        cairo_fill_preserve(cr);
-        color(cr, a, 1);
-        cairo_set_line_width(cr, 3 * k);
-        cairo_stroke(cr);
+        color(cr, accent(ui), 1);
+        cairo_set_line_width(cr, 2 * k);
+        rrect(cr, x + k, y + k, w - 2 * k, h - 2 * k, 8 * k);
     } else {
-        color(cr, p->text, ui->set->high_contrast ? 0.0 : 0.06);
-        cairo_fill_preserve(cr);
-        color(cr, p->rule, ui->set->high_contrast ? 1 : 0.6);
-        cairo_set_line_width(cr, 1.2 * k);
-        cairo_stroke(cr);
+        color(cr, danger ? err : l.rule, 1);
+        cairo_set_line_width(cr, k);
+        rrect(cr, x + 0.5 * k, y + 0.5 * k, w - k, h - k, 8 * k);
     }
+    cairo_stroke(cr);
 }
 
 typedef struct { const char *name, *desc, *icon, *tag; } Item;
+
+/* Leaving ends the session, and what the other apps have not saved with it. */
+static bool is_danger(const Ui *ui, const Cell *c) {
+    return c->type == CELL_ENTRY && ui->cat->entry[c->id].action == ACTION_LOGOUT;
+}
 
 static Item item_of(const Ui *ui, const Cell *c, char *buf, size_t size) {
     Item it = { "", "", "folder", "" };
@@ -680,12 +743,12 @@ static void draw_cell(cairo_t *cr, const Ui *ui, const Cell *c, double x, double
     double k = ui->k;
     char buf[64];
     Item it = item_of(ui, c, buf, sizeof buf);
-    draw_frame(cr, ui, x, y, c->w, c->h, selected);
+    draw_frame(cr, ui, x, y, c->w, c->h, selected, is_danger(ui, c));
     if (c->fixed || c->type == CELL_BACK) {             /* a button of the footer, or the way back: quiet and small */
         double icon = 26 * k, room = c->w - icon - 38 * k;
         draw_icon(cr, ui, it.icon, it.name, side(ui, x, c->w, 14 * k, icon), y + (c->h - icon) / 2, icon, scale);
         font(cr, ui, 14 * k, false);
-        color(cr, p->dim, 1);
+        color(cr, look(ui).dim, 1);
         text_fit(cr, ui, side(ui, x, c->w, 14 * k + icon + 10 * k, room), y + c->h / 2, room, it.name);
         return;
     }
@@ -696,7 +759,7 @@ static void draw_cell(cairo_t *cr, const Ui *ui, const Cell *c, double x, double
         font(cr, ui, 13 * k, false);
         double tag_text_w = pac_font_width(cr, it.tag);
         tag_w = tag_text_w + 16 * k;
-        color(cr, p->dim, 1);
+        color(cr, look(ui).dim, 1);
         text_at(cr, side(ui, x, c->w, c->w - end - tag_text_w, tag_text_w), y + c->h / 2, it.tag);   /* `end` from the far edge */
     }
     double room = c->w - start - end - tag_w, tx = side(ui, x, c->w, start, room);
@@ -705,7 +768,7 @@ static void draw_cell(cairo_t *cr, const Ui *ui, const Cell *c, double x, double
     color(cr, p->text, 1);
     text_fit(cr, ui, tx, y + c->h / 2 - 12 * k, room, it.name);
     font(cr, ui, 14.5 * k, false);
-    color(cr, p->dim, 1);
+    color(cr, look(ui).dim, 1);
     text_fit(cr, ui, tx, y + c->h / 2 + 13 * k, room, it.desc);
 }
 
@@ -714,14 +777,16 @@ static bool composing_now(const char *preedit) { return preedit[0] != '\0'; }
 static void draw_search(cairo_t *cr, Ui *ui) {
     const PacPalette *p = pal(ui);
     double k = ui->k, x = ui->body_x, y = ui->search_y, w = ui->body_w, h = ui->search_h;
-    rect(cr, x, y, w, h);
-    color(cr, p->text, ui->set->high_contrast ? 0.0 : 0.09);
-    cairo_fill_preserve(cr);
-    color(cr, ui->set->high_contrast ? p->text : p->rule, 1);
-    cairo_set_line_width(cr, (ui->set->high_contrast ? 2.5 : 1.5) * k);
+    Look l = look(ui);
+    rrect(cr, x, y, w, h, 8 * k);
+    color(cr, l.card, 1);
+    cairo_fill(cr);
+    color(cr, ui->set->high_contrast ? p->text : l.rule, 1);
+    cairo_set_line_width(cr, (ui->set->high_contrast ? 2 : 1) * k);
+    rrect(cr, x + 0.5 * k, y + 0.5 * k, w - k, h - k, 8 * k);
     cairo_stroke(cr);
 
-    color(cr, p->dim, 1);                               /* the magnifying glass, at the start side */
+    color(cr, look(ui).dim, 1);                               /* the magnifying glass, at the start side */
     if (!draw_symbol(cr, ui, 0xF002, side(ui, x, w, 16 * k, 36 * k), y + (h - 36 * k) / 2, 36 * k, p->dim)) {
         cairo_set_line_width(cr, 3 * k);
         cairo_arc(cr, flip(ui, x, w, x + 34 * k), y + h / 2 - 3 * k, 9 * k, 0, 2 * M_PI);
@@ -735,7 +800,7 @@ static void draw_search(cairo_t *cr, Ui *ui) {
     const char *preedit = field_preedit(&ui->query);    /* what an input method is composing, if anything */
     font(cr, ui, 26 * k, false);
     if (ui->query.len == 0 && !preedit[0]) {
-        color(cr, p->dim, 1);
+        color(cr, look(ui).dim, 1);
         text_fit(cr, ui, side(ui, x, w, 76 * k, room), y + h / 2, room, _("Search apps, folders and settings"));
         caret = ui->rtl ? x + w - 66 * k - 4.5 * k : x + 66 * k + 2 * k;      /* the start of the line, at its start side */
     } else {
@@ -777,10 +842,10 @@ static void draw_labels(cairo_t *cr, const Ui *ui) {
         const Label *l = &ui->label[i];
         double y = l->y + (l->style == LABEL_SECTION ? 12 : l->style == LABEL_TITLE ? 25 : 0) * k;
         switch (l->style) {
-        case LABEL_SECTION: font(cr, ui, 15 * k, true); color(cr, p->dim, 1); break;
+        case LABEL_SECTION: font(cr, ui, 15 * k, true); color(cr, look(ui).dim, 1); break;
         case LABEL_TITLE: font(cr, ui, 30 * k, true); color(cr, p->text, 1); break;
         case LABEL_MESSAGE: font(cr, ui, 22 * k, true); color(cr, p->text, 1); break;
-        default: font(cr, ui, 16 * k, false); color(cr, p->dim, 1); break;
+        default: font(cr, ui, 16 * k, false); color(cr, look(ui).dim, 1); break;
         }
         text_fit(cr, ui, ui->rtl ? 0 : l->x, y, ui->body_w - l->x, l->text);   /* the box ends where the start offset says */
     }
@@ -790,8 +855,8 @@ static void draw_scrollbar(cairo_t *cr, const Ui *ui) {
     if (ui->content_h <= ui->body_h) return;
     double k = ui->k, track = ui->body_h, bar = track * ui->body_h / ui->content_h;
     double at = (track - bar) * ui->scroll / (ui->content_h - ui->body_h);
-    rect(cr, ui->rtl ? ui->body_x - 13 * k : ui->body_x + ui->body_w + 8 * k, ui->body_y + at, 5 * k, bar);
-    color(cr, pal(ui)->dim, 0.8);
+    rrect(cr, ui->rtl ? ui->body_x - 13 * k : ui->body_x + ui->body_w + 8 * k, ui->body_y + at, 5 * k, bar, 2.5 * k);
+    color(cr, look(ui).dim, 0.8);
     cairo_fill(cr);
 }
 
@@ -808,12 +873,12 @@ static void draw_question(cairo_t *cr, const Ui *ui, double scale) {
     color(cr, p->text, 1);
     text_at(cr, mid - pac_font_width(cr, buf) / 2, top + 150 * k, buf);
     font(cr, ui, 20 * k, false);
-    color(cr, p->dim, 1);
+    color(cr, look(ui).dim, 1);
     text_at(cr, mid - pac_font_width(cr, e->desc) / 2, top + 196 * k, e->desc);
     for (int i = 0; i < ui->cell_count; i++) {
         const Cell *c = &ui->cell[i];
         bool yes = c->type == CELL_YES, sel = i == ui->sel;
-        draw_frame(cr, ui, c->x, c->y, c->w, c->h, sel);
+        draw_frame(cr, ui, c->x, c->y, c->w, c->h, sel, yes);
         font(cr, ui, 22 * k, true);
         color(cr, yes ? p->error : p->text, 1);        /* and the word: color is not the only sign */
         const char *label = yes ? e->name : _("Cancel");
@@ -843,7 +908,6 @@ static void draw_account(cairo_t *cr, const Ui *ui) {
 }
 
 void ui_draw(Ui *ui, cairo_t *cr, double scale) {
-    const PacPalette *p = pal(ui);
     double k = ui->k;
     icons_new_frame();
 
@@ -852,11 +916,13 @@ void ui_draw(Ui *ui, cairo_t *cr, double scale) {
     cairo_paint(cr);
     cairo_set_operator(cr, CAIRO_OPERATOR_OVER);
 
-    rect(cr, ui->panel_x, ui->panel_y, ui->panel_w, ui->panel_h);
-    color(cr, p->background, 1);
-    cairo_fill_preserve(cr);
-    color(cr, p->rule, 1);
-    cairo_set_line_width(cr, (ui->set->high_contrast ? 2.5 : 1.2) * k);
+    Look l = look(ui);
+    rrect(cr, ui->panel_x, ui->panel_y, ui->panel_w, ui->panel_h, 14 * k);
+    color(cr, l.bg, 0.98);
+    cairo_fill(cr);
+    color(cr, l.rule, 1);
+    cairo_set_line_width(cr, k);
+    rrect(cr, ui->panel_x + 0.5 * k, ui->panel_y + 0.5 * k, ui->panel_w - k, ui->panel_h - k, 14 * k);
     cairo_stroke(cr);
 
     if (ui->mode == MODE_ASK) {

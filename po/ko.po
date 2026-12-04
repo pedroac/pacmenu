@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pacmenu 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"POT-Creation-Date: 2026-12-04 00:53+0000\n"
 "PO-Revision-Date: 2026-11-18 00:00+0000\n"
 "Last-Translator: machine translation, not reviewed\n"
 "Language-Team: Korean\n"
@@ -16,7 +16,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-
 
 #. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
 #. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
@@ -238,113 +237,108 @@ msgstr "사전 단어"
 msgid "maps places"
 msgstr "지도 장소"
 
-#: src/catalog.c:296
+#: src/catalog.c:301
 msgid "folder folders"
 msgstr "폴더 폴더들"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "Your documents"
 msgstr "내 문서"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "documents files papers text letters"
 msgstr "문서 파일 서류 텍스트 편지"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "Files from the internet"
 msgstr "인터넷에서 받은 파일"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "downloads download files"
 msgstr "다운로드 내려받기 파일"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "Photos and images"
 msgstr "사진과 이미지"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "pictures images photos pics"
 msgstr "이미지 사진"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "Songs and audio"
 msgstr "노래와 오디오"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "music songs audio sound"
 msgstr "음악 노래 오디오 소리"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "Movies and clips"
 msgstr "영화와 클립"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "videos movies films clips"
 msgstr "동영상 영화 클립"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "Files on your desktop"
 msgstr "바탕 화면의 파일"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "desktop"
 msgstr "바탕 화면"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Home"
 msgstr "홈"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Your personal folder"
 msgstr "내 개인 폴더"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "home files personal documents"
 msgstr "홈 개인 파일 문서"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock"
 msgstr "잠금"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock the screen"
 msgstr "화면 잠그기"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "lock screen secure away"
 msgstr "잠금 화면 보안 자리 비움"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Leave"
 msgstr "나가기"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Close your session"
 msgstr "세션 닫기"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "leave logout log out sign out exit session"
 msgstr "나가기 로그아웃 로그 아웃 종료 세션"
 
-#: src/display.c:161
+#: src/display.c:164
 #, c-format
 msgid "pacmenu: cannot make a buffer of %dx%d\n"
 msgstr "pacmenu: %dx%d 크기의 버퍼를 만들 수 없습니다\n"
 
-#: src/display.c:400
+#: src/display.c:430
 #, c-format
 msgid "pacmenu: cannot connect to a Wayland compositor\n"
 msgstr "pacmenu: Wayland 컴포지터에 연결할 수 없습니다\n"
 
-#: src/display.c:414
+#: src/display.c:444
 #, c-format
 msgid "pacmenu: the compositor has no %s\n"
 msgstr "pacmenu: 컴포지터에 %s이(가) 없습니다\n"
-
-#: src/icons.c:277
-#, c-format
-msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
-msgstr "pacmenu: rsvg-convert가 설치되어 있지 않아 SVG 아이콘이 표시되지 않습니다\n"
 
 #: src/main.c:52
 #, c-format
@@ -364,29 +358,29 @@ msgstr "명령이 너무 깁니다"
 msgid "pacmenu: cannot start %s\n"
 msgstr "pacmenu: %s을(를) 시작할 수 없습니다\n"
 
-#: src/main.c:63 src/main.c:143
+#: src/main.c:63 src/main.c:161
 #, c-format
 msgid "pacmenu: cannot write %s\n"
 msgstr "pacmenu: %s을(를) 쓸 수 없습니다\n"
 
-#: src/main.c:150
+#: src/main.c:168
 #, c-format
 msgid "Usage: %s [options]\n"
 msgstr "사용법: %s [옵션]\n"
 
-#: src/main.c:151
+#: src/main.c:169
 msgid "  -C         high contrast: black and white\n"
 msgstr "  -C         고대비: 흑백\n"
 
-#: src/main.c:152
+#: src/main.c:170
 msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
 msgstr "  -t SCALE   글자 크기, 0.5~2.5 (기본값 1)\n"
 
-#: src/main.c:153
+#: src/main.c:171
 msgid "  -h         this help\n"
 msgstr "  -h         이 도움말\n"
 
-#: src/main.c:154
+#: src/main.c:172
 msgid ""
 "  --screenshot FILE [--size WxH] [--query TEXT]\n"
 "             draw the menu to a PNG file, without a compositor\n"
@@ -394,163 +388,171 @@ msgstr ""
 "  --screenshot 파일 [--size WxH] [--query 텍스트]\n"
 "             컴포지터 없이 메뉴를 PNG 파일로 그립니다\n"
 
-#: src/main.c:156
-msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
-msgstr "설정은 pacmenu.conf에 있습니다: /usr/share/doc/pacmenu의 pacmenu.conf를 참고하세요.\n"
+#: src/main.c:174
+msgid ""
+"Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr ""
+"설정은 pacmenu.conf에 있습니다: /usr/share/doc/pacmenu의 pacmenu.conf를 참고"
+"하세요.\n"
 
-#: src/main.c:177
+#: src/main.c:195
 #, c-format
 msgid "pacmenu: cannot use the language \"%s\"\n"
 msgstr "pacmenu: 언어 \"%s\"을(를) 사용할 수 없습니다\n"
 
-#: src/main.c:189
+#: src/main.c:207
 #, c-format
 msgid "pacmenu: text size must be from %.1f to %.1f\n"
 msgstr "pacmenu: 글자 크기는 %.1f에서 %.1f 사이여야 합니다\n"
 
-#: src/main.c:198
+#: src/main.c:216
 #, c-format
 msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
 msgstr "pacmenu: --size는 너비x높이 형식입니다(예: 1920x1080)\n"
 
-#: src/main.c:202
+#: src/main.c:220
 #, c-format
 msgid "pacmenu: unknown option %s (try -h)\n"
 msgstr "pacmenu: 알 수 없는 옵션 %s (-h를 사용해 보세요)\n"
 
-#: src/main.c:223
+#: src/main.c:242
 #, c-format
 msgid "pacmenu: ignoring %s: it is not private to you\n"
 msgstr "pacmenu: %s을(를) 무시합니다: 나만 쓸 수 있는 파일이 아닙니다\n"
 
-#: src/main.c:250
+#: src/main.c:272
 #, c-format
 msgid "Logged in as %s."
 msgstr "%s(으)로 로그인했습니다."
 
-#: src/main.c:251
+#: src/main.c:273
 msgid "Type to search. Page Down and Page Up change section."
 msgstr "입력하여 검색하세요. Page Down과 Page Up으로 구역을 바꿉니다."
 
-#: src/ui.c:87
+#: src/ui.c:108
 msgid "Essentials"
 msgstr "기본"
 
-#: src/ui.c:91
+#: src/ui.c:112
 msgid "Used lately"
 msgstr "최근 사용"
 
-#: src/ui.c:99
+#: src/ui.c:120
 msgid "All apps, by kind"
 msgstr "모든 앱, 종류별"
 
-#: src/ui.c:114
+#: src/ui.c:135
 #, c-format
 msgid "Nothing found for \"%.60s\"."
 msgstr "\"%.60s\"에 대한 결과가 없습니다."
 
-#: src/ui.c:116
+#: src/ui.c:137
 msgid "Try another word, like internet, music or downloads."
 msgstr "다른 단어를 시도해 보세요. 예: 인터넷, 음악, 다운로드."
 
-#: src/ui.c:600 src/ui.c:809
+#: src/ui.c:728 src/ui.c:965
 msgid "Back"
 msgstr "뒤로"
 
-#: src/ui.c:603
+#: src/ui.c:731
 #, c-format
 msgid "%d app"
 msgid_plural "%d apps"
 msgstr[0] "%d개의 앱"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Folder"
 msgstr "폴더"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Session"
 msgstr "세션"
 
-#: src/ui.c:671
+#: src/ui.c:804
 msgid "Search apps, folders and settings"
 msgstr "앱, 폴더, 설정 검색"
 
 #. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
 #. * language's question marks. It is also what is said aloud.
-#: src/ui.c:717 src/ui.c:801
+#: src/ui.c:871 src/ui.c:957
 #, c-format
 msgid "%s?"
 msgstr "%s?"
 
-#: src/ui.c:730 src/ui.c:810
+#: src/ui.c:884 src/ui.c:966
 msgid "Cancel"
 msgstr "취소"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "Nothing found."
 msgstr "결과가 없습니다."
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "%d result."
 msgid_plural "%d results."
 msgstr[0] "%d개의 결과."
 
 #. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
-#: src/ui.c:806
+#: src/ui.c:962
 #, c-format
 msgid "%s."
 msgstr "%s."
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#: pacommon/src/config_file.c:83
 #, c-format
 msgid "%s: %s: cannot be read: %s\n"
 msgstr "%s: %s: 읽을 수 없습니다: %s\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+#: pacommon/src/config_file.c:88
 msgid "not a regular file"
 msgstr "일반 파일이 아닙니다"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+#: pacommon/src/config_file.c:89
 msgid "too large"
 msgstr "너무 큽니다"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+#: pacommon/src/config_file.c:92
 msgid "cannot be read"
 msgstr "읽을 수 없습니다"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#: pacommon/src/config_file.c:93
 #, c-format
 msgid "%s: %s: %s, ignored\n"
 msgstr "%s: %s: %s, 무시했습니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#: pacommon/src/config_file.c:105
 #, c-format
 msgid "%s: %s:%d: line too long, ignored\n"
 msgstr "%s: %s:%d: 줄이 너무 길어 무시했습니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#: pacommon/src/config_file.c:106
 #, c-format
 msgid "%s: %s:%d: line has a NUL byte, ignored\n"
 msgstr "%s: %s:%d: 줄에 NUL 바이트가 있어 무시했습니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#: pacommon/src/config_file.c:118
 #, c-format
 msgid "%s: %s:%d: expected \"key = value\"\n"
 msgstr "%s: %s:%d: \"키 = 값\" 형식이어야 합니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#: pacommon/src/config_file.c:126
 #, c-format
 msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
 msgstr "%s: %s:%d: \"%s = %s\"을(를) 무시했습니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#: pacommon/src/config_file.c:132
 #, c-format
 msgid "%s: %s: too large, the rest is ignored\n"
 msgstr "%s: %s: 너무 큽니다. 나머지는 무시합니다\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#: pacommon/src/icon_theme.c:307
+#, c-format
+msgid "%s: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "%s: rsvg-convert가 설치되어 있지 않아 SVG 아이콘이 표시되지 않습니다\n"
+
+#: pacommon/src/speech.c:60
 #, c-format
 msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
 msgstr "%s: 음성 서버에 연결할 수 없어 아무것도 읽지 않습니다\n"

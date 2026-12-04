@@ -11,6 +11,14 @@ bottom. What you open often is shown first next time.
 Your picture (`~/.face`, or the one AccountsService has) and user name, bottom left, to check that it is
 the right account. Only with `resources = normal` and `privacy = normal`.
 
+## Essentials
+
+The first tiles are set with `essentials` lines in `pacmenu.conf` (the first in a file replaces the defaults
+and earlier files), one line for each tile: a role
+(`browser`), a folder (`downloads`), a `.desktop` file, `auto` (the app you use most that is not shown yet),
+`auto games` (the most used of a role or kind) or `exec firefox --private-window` (any command, never written
+to the usage file).
+
 ## Search
 
 Type from anywhere; Enter opens the first result. You do not have to know the name: `internet` finds the
@@ -20,7 +28,7 @@ browsers, `downloads` the folder, `images` the Pictures folder and the image vie
 ## Keyboard and pointer
 
 Arrows, Tab, Page Up and Page Down (from section to section: Essentials, Used lately, the kinds, Lock and
-Leave), Enter, Esc, or click and the wheel. Leave logs out at once; `confirm = yes` makes it ask a second time.
+Leave), Enter, Esc, or click and the wheel. Leave turns red when selected, because logging out can lose what other apps have not saved; it logs out at once; `confirm = yes` makes it ask a second time.
 
 ## Fonts
 
@@ -68,7 +76,8 @@ and Arabic in it.
 
 - `make I18N=0`: no translations.
 - `make SPEECH=none`: no speech.
-- `make PACOMMON=path`: pacommon is not in `../pacommon`.
+- `make PACOMMON=path`: which pacommon to build with. By default the `./pacommon` submodule, if checked out,
+  else `../pacommon`.
 - `rsvg-convert` is optional: without it SVG icons are not shown.
 
 ## Only one at a time

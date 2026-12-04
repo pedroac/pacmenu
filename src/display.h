@@ -20,6 +20,7 @@ typedef struct {
     /* The pointer moved; returns whether something that can be clicked is there. */
     bool (*motion)(void *data, double x, double y);
     void (*button)(void *data, double x, double y);       /* the left button went down */
+    void (*release)(void *data);                          /* the left button came up. May be NULL */
     void (*axis)(void *data, double dy);                  /* the wheel, in logical pixels */
     void (*closed)(void *data);                           /* the compositor took the surface away */
     /* An input method (for Chinese, Japanese, Korean, ...) is composing text: show it after what was typed, underlined; ""

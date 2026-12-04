@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pacmenu 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"POT-Creation-Date: 2026-12-04 00:53+0000\n"
 "PO-Revision-Date: 2026-11-18 00:00+0000\n"
 "Last-Translator: machine translation, not reviewed\n"
 "Language-Team: Bengali\n"
@@ -16,7 +16,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 
 #. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
 #. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
@@ -238,113 +237,108 @@ msgstr "অভিধান শব্দ"
 msgid "maps places"
 msgstr "মানচিত্র স্থান"
 
-#: src/catalog.c:296
+#: src/catalog.c:301
 msgid "folder folders"
 msgstr "ফোল্ডার ফোল্ডারসমূহ"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "Your documents"
 msgstr "আপনার নথি"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "documents files papers text letters"
 msgstr "নথি ফাইল কাগজ লেখা চিঠি"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "Files from the internet"
 msgstr "ইন্টারনেট থেকে ফাইল"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "downloads download files"
 msgstr "ডাউনলোড ডাউনলোড ফাইল"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "Photos and images"
 msgstr "ছবি ও ফটো"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "pictures images photos pics"
 msgstr "ছবি ফটো"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "Songs and audio"
 msgstr "গান ও অডিও"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "music songs audio sound"
 msgstr "সংগীত গান অডিও শব্দ"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "Movies and clips"
 msgstr "সিনেমা ও ক্লিপ"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "videos movies films clips"
 msgstr "ভিডিও সিনেমা ক্লিপ"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "Files on your desktop"
 msgstr "আপনার ডেস্কটপের ফাইল"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "desktop"
 msgstr "ডেস্কটপ"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Home"
 msgstr "হোম"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Your personal folder"
 msgstr "আপনার ব্যক্তিগত ফোল্ডার"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "home files personal documents"
 msgstr "হোম ব্যক্তিগত ফাইল নথি"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock"
 msgstr "লক"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock the screen"
 msgstr "পর্দা লক করুন"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "lock screen secure away"
 msgstr "লক পর্দা নিরাপদ দূরে"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Leave"
 msgstr "বেরোন"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Close your session"
 msgstr "আপনার সেশন বন্ধ করুন"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "leave logout log out sign out exit session"
 msgstr "বেরোন লগআউট লগ আউট সাইন আউট প্রস্থান সেশন"
 
-#: src/display.c:161
+#: src/display.c:164
 #, c-format
 msgid "pacmenu: cannot make a buffer of %dx%d\n"
 msgstr "pacmenu: %dx%d মাপের বাফার তৈরি করা যায়নি\n"
 
-#: src/display.c:400
+#: src/display.c:430
 #, c-format
 msgid "pacmenu: cannot connect to a Wayland compositor\n"
 msgstr "pacmenu: Wayland কম্পোজিটরের সঙ্গে সংযোগ করা যায়নি\n"
 
-#: src/display.c:414
+#: src/display.c:444
 #, c-format
 msgid "pacmenu: the compositor has no %s\n"
 msgstr "pacmenu: কম্পোজিটরে %s নেই\n"
-
-#: src/icons.c:277
-#, c-format
-msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
-msgstr "pacmenu: rsvg-convert ইনস্টল করা নেই, তাই SVG আইকন দেখানো হচ্ছে না\n"
 
 #: src/main.c:52
 #, c-format
@@ -364,29 +358,29 @@ msgstr "কমান্ডটি খুব বড়"
 msgid "pacmenu: cannot start %s\n"
 msgstr "pacmenu: %s চালু করা যায়নি\n"
 
-#: src/main.c:63 src/main.c:143
+#: src/main.c:63 src/main.c:161
 #, c-format
 msgid "pacmenu: cannot write %s\n"
 msgstr "pacmenu: %s লেখা যায়নি\n"
 
-#: src/main.c:150
+#: src/main.c:168
 #, c-format
 msgid "Usage: %s [options]\n"
 msgstr "ব্যবহার: %s [বিকল্প]\n"
 
-#: src/main.c:151
+#: src/main.c:169
 msgid "  -C         high contrast: black and white\n"
 msgstr "  -C         উচ্চ বৈপরীত্য: সাদা-কালো\n"
 
-#: src/main.c:152
+#: src/main.c:170
 msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
 msgstr "  -t SCALE   লেখার আকার, 0.5 থেকে 2.5 (ডিফল্ট 1)\n"
 
-#: src/main.c:153
+#: src/main.c:171
 msgid "  -h         this help\n"
 msgstr "  -h         এই সাহায্য\n"
 
-#: src/main.c:154
+#: src/main.c:172
 msgid ""
 "  --screenshot FILE [--size WxH] [--query TEXT]\n"
 "             draw the menu to a PNG file, without a compositor\n"
@@ -394,105 +388,107 @@ msgstr ""
 "  --screenshot ফাইল [--size WxH] [--query লেখা]\n"
 "             কম্পোজিটর ছাড়াই মেনুটি একটি PNG ফাইলে আঁকে\n"
 
-#: src/main.c:156
-msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
-msgstr "সেটিংস pacmenu.conf-এ আছে: /usr/share/doc/pacmenu-এ pacmenu.conf দেখুন।\n"
+#: src/main.c:174
+msgid ""
+"Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr ""
+"সেটিংস pacmenu.conf-এ আছে: /usr/share/doc/pacmenu-এ pacmenu.conf দেখুন।\n"
 
-#: src/main.c:177
+#: src/main.c:195
 #, c-format
 msgid "pacmenu: cannot use the language \"%s\"\n"
 msgstr "pacmenu: \"%s\" ভাষা ব্যবহার করা যায়নি\n"
 
-#: src/main.c:189
+#: src/main.c:207
 #, c-format
 msgid "pacmenu: text size must be from %.1f to %.1f\n"
 msgstr "pacmenu: লেখার আকার %.1f থেকে %.1f-এর মধ্যে হতে হবে\n"
 
-#: src/main.c:198
+#: src/main.c:216
 #, c-format
 msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
 msgstr "pacmenu: --size হলো প্রস্থxউচ্চতা, যেমন 1920x1080\n"
 
-#: src/main.c:202
+#: src/main.c:220
 #, c-format
 msgid "pacmenu: unknown option %s (try -h)\n"
 msgstr "pacmenu: অজানা বিকল্প %s (-h চেষ্টা করুন)\n"
 
-#: src/main.c:223
+#: src/main.c:242
 #, c-format
 msgid "pacmenu: ignoring %s: it is not private to you\n"
 msgstr "pacmenu: %s উপেক্ষা করা হচ্ছে: এটি শুধু আপনার নয়\n"
 
-#: src/main.c:250
+#: src/main.c:272
 #, c-format
 msgid "Logged in as %s."
 msgstr "%s হিসেবে লগ ইন করা আছে।"
 
-#: src/main.c:251
+#: src/main.c:273
 msgid "Type to search. Page Down and Page Up change section."
 msgstr "অনুসন্ধানের জন্য লিখুন। Page Down ও Page Up বিভাগ বদলায়।"
 
-#: src/ui.c:87
+#: src/ui.c:108
 msgid "Essentials"
 msgstr "প্রয়োজনীয়"
 
-#: src/ui.c:91
+#: src/ui.c:112
 msgid "Used lately"
 msgstr "সম্প্রতি ব্যবহৃত"
 
-#: src/ui.c:99
+#: src/ui.c:120
 msgid "All apps, by kind"
 msgstr "সব অ্যাপ, ধরন অনুযায়ী"
 
-#: src/ui.c:114
+#: src/ui.c:135
 #, c-format
 msgid "Nothing found for \"%.60s\"."
 msgstr "কোনো ফল পাওয়া যায়নি \"%.60s\" এর জন্য।"
 
-#: src/ui.c:116
+#: src/ui.c:137
 msgid "Try another word, like internet, music or downloads."
 msgstr "অন্য শব্দ চেষ্টা করুন, যেমন ইন্টারনেট, সংগীত বা ডাউনলোড।"
 
-#: src/ui.c:600 src/ui.c:809
+#: src/ui.c:728 src/ui.c:965
 msgid "Back"
 msgstr "পিছনে"
 
-#: src/ui.c:603
+#: src/ui.c:731
 #, c-format
 msgid "%d app"
 msgid_plural "%d apps"
 msgstr[0] "%d টি অ্যাপ"
 msgstr[1] "%d টি অ্যাপ"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Folder"
 msgstr "ফোল্ডার"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Session"
 msgstr "সেশন"
 
-#: src/ui.c:671
+#: src/ui.c:804
 msgid "Search apps, folders and settings"
 msgstr "অ্যাপ, ফোল্ডার ও সেটিংস খুঁজুন"
 
 #. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
 #. * language's question marks. It is also what is said aloud.
-#: src/ui.c:717 src/ui.c:801
+#: src/ui.c:871 src/ui.c:957
 #, c-format
 msgid "%s?"
 msgstr "%s?"
 
-#: src/ui.c:730 src/ui.c:810
+#: src/ui.c:884 src/ui.c:966
 msgid "Cancel"
 msgstr "বাতিল"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "Nothing found."
 msgstr "কিছু পাওয়া যায়নি।"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "%d result."
 msgid_plural "%d results."
@@ -500,59 +496,64 @@ msgstr[0] "%d টি ফল।"
 msgstr[1] "%d টি ফল।"
 
 #. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
-#: src/ui.c:806
+#: src/ui.c:962
 #, c-format
 msgid "%s."
 msgstr "%s।"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#: pacommon/src/config_file.c:83
 #, c-format
 msgid "%s: %s: cannot be read: %s\n"
 msgstr "%s: %s: পড়া যায়নি: %s\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+#: pacommon/src/config_file.c:88
 msgid "not a regular file"
 msgstr "সাধারণ ফাইল নয়"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+#: pacommon/src/config_file.c:89
 msgid "too large"
 msgstr "খুব বড়"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+#: pacommon/src/config_file.c:92
 msgid "cannot be read"
 msgstr "পড়া যায় না"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#: pacommon/src/config_file.c:93
 #, c-format
 msgid "%s: %s: %s, ignored\n"
 msgstr "%s: %s: %s, উপেক্ষা করা হলো\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#: pacommon/src/config_file.c:105
 #, c-format
 msgid "%s: %s:%d: line too long, ignored\n"
 msgstr "%s: %s:%d: লাইন খুব লম্বা, উপেক্ষা করা হলো\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#: pacommon/src/config_file.c:106
 #, c-format
 msgid "%s: %s:%d: line has a NUL byte, ignored\n"
 msgstr "%s: %s:%d: লাইনে NUL বাইট আছে, উপেক্ষা করা হলো\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#: pacommon/src/config_file.c:118
 #, c-format
 msgid "%s: %s:%d: expected \"key = value\"\n"
 msgstr "%s: %s:%d: \"কী = মান\" প্রত্যাশিত\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#: pacommon/src/config_file.c:126
 #, c-format
 msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
 msgstr "%s: %s:%d: \"%s = %s\" উপেক্ষা করা হলো\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#: pacommon/src/config_file.c:132
 #, c-format
 msgid "%s: %s: too large, the rest is ignored\n"
 msgstr "%s: %s: খুব বড়, বাকিটা উপেক্ষা করা হলো\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#: pacommon/src/icon_theme.c:307
+#, c-format
+msgid "%s: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "%s: rsvg-convert ইনস্টল করা নেই, তাই SVG আইকন দেখানো হচ্ছে না\n"
+
+#: pacommon/src/speech.c:60
 #, c-format
 msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
 msgstr "%s: স্পিচ সার্ভারে পৌঁছানো যায়নি, তাই কিছু বলা হবে না\n"

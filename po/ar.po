@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pacmenu 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"POT-Creation-Date: 2026-12-04 00:53+0000\n"
 "PO-Revision-Date: 2026-11-18 00:00+0000\n"
 "Last-Translator: machine translation, not reviewed\n"
 "Language-Team: Arabic\n"
@@ -15,8 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 
 #. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
 #. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
@@ -238,113 +238,108 @@ msgstr "قاموس كلمات"
 msgid "maps places"
 msgstr "خرائط أماكن"
 
-#: src/catalog.c:296
+#: src/catalog.c:301
 msgid "folder folders"
 msgstr "مجلد مجلدات"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "Your documents"
 msgstr "مستنداتك"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "documents files papers text letters"
 msgstr "مستندات ملفات أوراق نص رسائل"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "Files from the internet"
 msgstr "ملفات من الإنترنت"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "downloads download files"
 msgstr "تنزيلات تنزيل ملفات"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "Photos and images"
 msgstr "الصور والرسوم"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "pictures images photos pics"
 msgstr "صور رسوم لقطات"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "Songs and audio"
 msgstr "الأغاني والصوتيات"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "music songs audio sound"
 msgstr "موسيقى أغاني صوت صوتيات"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "Movies and clips"
 msgstr "الأفلام ومقاطع الفيديو"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "videos movies films clips"
 msgstr "فيديو أفلام مقاطع"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "Files on your desktop"
 msgstr "ملفات سطح المكتب"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "desktop"
 msgstr "سطح المكتب"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Home"
 msgstr "المجلد الشخصي"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Your personal folder"
 msgstr "مجلدك الشخصي"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "home files personal documents"
 msgstr "شخصي منزل ملفات مستندات"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock"
 msgstr "قفل"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock the screen"
 msgstr "قفل الشاشة"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "lock screen secure away"
 msgstr "قفل شاشة أمان بعيد"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Leave"
 msgstr "خروج"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Close your session"
 msgstr "إنهاء جلستك"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "leave logout log out sign out exit session"
 msgstr "خروج تسجيل الخروج إنهاء جلسة"
 
-#: src/display.c:161
+#: src/display.c:164
 #, c-format
 msgid "pacmenu: cannot make a buffer of %dx%d\n"
 msgstr "pacmenu: تعذّر إنشاء مخزن مؤقت بحجم %dx%d\n"
 
-#: src/display.c:400
+#: src/display.c:430
 #, c-format
 msgid "pacmenu: cannot connect to a Wayland compositor\n"
 msgstr "pacmenu: تعذّر الاتصال بمركّب Wayland\n"
 
-#: src/display.c:414
+#: src/display.c:444
 #, c-format
 msgid "pacmenu: the compositor has no %s\n"
 msgstr "pacmenu: المركّب لا يملك %s\n"
-
-#: src/icons.c:277
-#, c-format
-msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
-msgstr "pacmenu: rsvg-convert غير مثبّت، لذلك لا تُعرض أيقونات SVG\n"
 
 #: src/main.c:52
 #, c-format
@@ -364,29 +359,29 @@ msgstr "الأمر طويل جدًا"
 msgid "pacmenu: cannot start %s\n"
 msgstr "pacmenu: تعذّر تشغيل %s\n"
 
-#: src/main.c:63 src/main.c:143
+#: src/main.c:63 src/main.c:161
 #, c-format
 msgid "pacmenu: cannot write %s\n"
 msgstr "pacmenu: تعذّرت الكتابة إلى %s\n"
 
-#: src/main.c:150
+#: src/main.c:168
 #, c-format
 msgid "Usage: %s [options]\n"
 msgstr "الاستخدام: %s [خيارات]\n"
 
-#: src/main.c:151
+#: src/main.c:169
 msgid "  -C         high contrast: black and white\n"
 msgstr "  -C         تباين عالٍ: أبيض وأسود\n"
 
-#: src/main.c:152
+#: src/main.c:170
 msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
 msgstr "  -t SCALE   حجم النص من 0.5 إلى 2.5 (الافتراضي 1)\n"
 
-#: src/main.c:153
+#: src/main.c:171
 msgid "  -h         this help\n"
 msgstr "  -h         هذه المساعدة\n"
 
-#: src/main.c:154
+#: src/main.c:172
 msgid ""
 "  --screenshot FILE [--size WxH] [--query TEXT]\n"
 "             draw the menu to a PNG file, without a compositor\n"
@@ -394,70 +389,72 @@ msgstr ""
 "  --screenshot ملف [--size WxH] [--query نص]\n"
 "             يرسم القائمة في ملف PNG، بدون مركّب\n"
 
-#: src/main.c:156
-msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
-msgstr "الإعدادات في pacmenu.conf: انظر pacmenu.conf في /usr/share/doc/pacmenu.\n"
+#: src/main.c:174
+msgid ""
+"Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr ""
+"الإعدادات في pacmenu.conf: انظر pacmenu.conf في /usr/share/doc/pacmenu.\n"
 
-#: src/main.c:177
+#: src/main.c:195
 #, c-format
 msgid "pacmenu: cannot use the language \"%s\"\n"
 msgstr "pacmenu: تعذّر استخدام اللغة \"%s\"\n"
 
-#: src/main.c:189
+#: src/main.c:207
 #, c-format
 msgid "pacmenu: text size must be from %.1f to %.1f\n"
 msgstr "pacmenu: يجب أن يكون حجم النص بين %.1f و%.1f\n"
 
-#: src/main.c:198
+#: src/main.c:216
 #, c-format
 msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
 msgstr "pacmenu: ‎--size هو العرضxالارتفاع، مثل 1920x1080\n"
 
-#: src/main.c:202
+#: src/main.c:220
 #, c-format
 msgid "pacmenu: unknown option %s (try -h)\n"
 msgstr "pacmenu: خيار غير معروف %s (جرّب -h)\n"
 
-#: src/main.c:223
+#: src/main.c:242
 #, c-format
 msgid "pacmenu: ignoring %s: it is not private to you\n"
 msgstr "pacmenu: تم تجاهل %s: ليس خاصًا بك\n"
 
-#: src/main.c:250
+#: src/main.c:272
 #, c-format
 msgid "Logged in as %s."
 msgstr "تم تسجيل الدخول باسم %s."
 
-#: src/main.c:251
+#: src/main.c:273
 msgid "Type to search. Page Down and Page Up change section."
 msgstr "اكتب للبحث. مفتاحا Page Down وPage Up يغيّران القسم."
 
-#: src/ui.c:87
+#: src/ui.c:108
 msgid "Essentials"
 msgstr "الأساسية"
 
-#: src/ui.c:91
+#: src/ui.c:112
 msgid "Used lately"
 msgstr "المستخدمة مؤخرًا"
 
-#: src/ui.c:99
+#: src/ui.c:120
 msgid "All apps, by kind"
 msgstr "كل التطبيقات حسب النوع"
 
-#: src/ui.c:114
+#: src/ui.c:135
 #, c-format
 msgid "Nothing found for \"%.60s\"."
 msgstr "لم يُعثر على شيء لـ \"%.60s\"."
 
-#: src/ui.c:116
+#: src/ui.c:137
 msgid "Try another word, like internet, music or downloads."
 msgstr "جرّب كلمة أخرى، مثل إنترنت أو موسيقى أو تنزيلات."
 
-#: src/ui.c:600 src/ui.c:809
+#: src/ui.c:728 src/ui.c:965
 msgid "Back"
 msgstr "رجوع"
 
-#: src/ui.c:603
+#: src/ui.c:731
 #, c-format
 msgid "%d app"
 msgid_plural "%d apps"
@@ -468,35 +465,35 @@ msgstr[3] "%d تطبيقات"
 msgstr[4] "%d تطبيقًا"
 msgstr[5] "%d تطبيق"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Folder"
 msgstr "مجلد"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Session"
 msgstr "الجلسة"
 
-#: src/ui.c:671
+#: src/ui.c:804
 msgid "Search apps, folders and settings"
 msgstr "ابحث في التطبيقات والمجلدات والإعدادات"
 
 #. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
 #. * language's question marks. It is also what is said aloud.
-#: src/ui.c:717 src/ui.c:801
+#: src/ui.c:871 src/ui.c:957
 #, c-format
 msgid "%s?"
 msgstr "%s؟"
 
-#: src/ui.c:730 src/ui.c:810
+#: src/ui.c:884 src/ui.c:966
 msgid "Cancel"
 msgstr "إلغاء"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "Nothing found."
 msgstr "لم يُعثر على شيء."
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "%d result."
 msgid_plural "%d results."
@@ -508,59 +505,64 @@ msgstr[4] "%d نتيجةً."
 msgstr[5] "%d نتيجة."
 
 #. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
-#: src/ui.c:806
+#: src/ui.c:962
 #, c-format
 msgid "%s."
 msgstr "%s."
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#: pacommon/src/config_file.c:83
 #, c-format
 msgid "%s: %s: cannot be read: %s\n"
 msgstr "%s: %s: تعذّرت قراءته: %s\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+#: pacommon/src/config_file.c:88
 msgid "not a regular file"
 msgstr "ليس ملفًا عاديًا"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+#: pacommon/src/config_file.c:89
 msgid "too large"
 msgstr "كبير جدًا"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+#: pacommon/src/config_file.c:92
 msgid "cannot be read"
 msgstr "لا يمكن قراءته"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#: pacommon/src/config_file.c:93
 #, c-format
 msgid "%s: %s: %s, ignored\n"
 msgstr "%s: %s: %s، تم تجاهله\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#: pacommon/src/config_file.c:105
 #, c-format
 msgid "%s: %s:%d: line too long, ignored\n"
 msgstr "%s: %s:%d: السطر طويل جدًا، تم تجاهله\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#: pacommon/src/config_file.c:106
 #, c-format
 msgid "%s: %s:%d: line has a NUL byte, ignored\n"
 msgstr "%s: %s:%d: السطر يحتوي على بايت NUL، تم تجاهله\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#: pacommon/src/config_file.c:118
 #, c-format
 msgid "%s: %s:%d: expected \"key = value\"\n"
 msgstr "%s: %s:%d: المتوقع \"مفتاح = قيمة\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#: pacommon/src/config_file.c:126
 #, c-format
 msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
 msgstr "%s: %s:%d: تم تجاهل \"%s = %s\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#: pacommon/src/config_file.c:132
 #, c-format
 msgid "%s: %s: too large, the rest is ignored\n"
 msgstr "%s: %s: كبير جدًا، يُتجاهل الباقي\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#: pacommon/src/icon_theme.c:307
+#, c-format
+msgid "%s: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "%s: rsvg-convert غير مثبّت، لذلك لا تُعرض أيقونات SVG\n"
+
+#: pacommon/src/speech.c:60
 #, c-format
 msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
 msgstr "%s: تعذّر الاتصال بخادم الكلام، لذا لن يُنطق شيء\n"

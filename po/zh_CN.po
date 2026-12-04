@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pacmenu 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 16:36+0000\n"
+"POT-Creation-Date: 2026-12-04 00:53+0000\n"
 "PO-Revision-Date: 2026-11-18 00:00+0000\n"
 "Last-Translator: machine translation, not reviewed\n"
 "Language-Team: Chinese (Simplified)\n"
@@ -16,7 +16,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-
 
 #. TRANSLATORS: the second string of each kind (internet, office...) is the words a person types to find
 #. * it, separated by spaces: write the ones people of your language use. The English ones keep working.
@@ -238,113 +237,108 @@ msgstr "词典 单词"
 msgid "maps places"
 msgstr "地图 地点"
 
-#: src/catalog.c:296
+#: src/catalog.c:301
 msgid "folder folders"
 msgstr "文件夹 目录"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "Your documents"
 msgstr "您的文档"
 
-#: src/catalog.c:304
+#: src/catalog.c:309
 msgid "documents files papers text letters"
 msgstr "文档 文件 文稿 文本 信件"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "Files from the internet"
 msgstr "来自互联网的文件"
 
-#: src/catalog.c:305
+#: src/catalog.c:310
 msgid "downloads download files"
 msgstr "下载 下载 文件"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "Photos and images"
 msgstr "照片和图像"
 
-#: src/catalog.c:306
+#: src/catalog.c:311
 msgid "pictures images photos pics"
 msgstr "图片 图像 照片"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "Songs and audio"
 msgstr "歌曲和音频"
 
-#: src/catalog.c:307
+#: src/catalog.c:312
 msgid "music songs audio sound"
 msgstr "音乐 歌曲 音频 声音"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "Movies and clips"
 msgstr "电影和短片"
 
-#: src/catalog.c:308
+#: src/catalog.c:313
 msgid "videos movies films clips"
 msgstr "视频 电影 短片 影片"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "Files on your desktop"
 msgstr "桌面上的文件"
 
-#: src/catalog.c:309
+#: src/catalog.c:314
 msgid "desktop"
 msgstr "桌面"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Home"
 msgstr "主文件夹"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "Your personal folder"
 msgstr "您的个人文件夹"
 
-#: src/catalog.c:313
+#: src/catalog.c:318
 msgid "home files personal documents"
 msgstr "主文件夹 个人 文件 文档"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock"
 msgstr "锁定"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "Lock the screen"
 msgstr "锁定屏幕"
 
-#: src/catalog.c:326
+#: src/catalog.c:352
 msgid "lock screen secure away"
 msgstr "锁定 屏幕 安全 离开"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Leave"
 msgstr "退出"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "Close your session"
 msgstr "关闭您的会话"
 
-#: src/catalog.c:327
+#: src/catalog.c:353
 msgid "leave logout log out sign out exit session"
 msgstr "退出 注销 登出 结束 会话"
 
-#: src/display.c:161
+#: src/display.c:164
 #, c-format
 msgid "pacmenu: cannot make a buffer of %dx%d\n"
 msgstr "pacmenu: 无法创建 %dx%d 的缓冲区\n"
 
-#: src/display.c:400
+#: src/display.c:430
 #, c-format
 msgid "pacmenu: cannot connect to a Wayland compositor\n"
 msgstr "pacmenu: 无法连接到 Wayland 合成器\n"
 
-#: src/display.c:414
+#: src/display.c:444
 #, c-format
 msgid "pacmenu: the compositor has no %s\n"
 msgstr "pacmenu: 合成器没有 %s\n"
-
-#: src/icons.c:277
-#, c-format
-msgid "pacmenu: rsvg-convert is not installed, so SVG icons are not shown\n"
-msgstr "pacmenu: 未安装 rsvg-convert，因此不显示 SVG 图标\n"
 
 #: src/main.c:52
 #, c-format
@@ -364,29 +358,29 @@ msgstr "命令太长"
 msgid "pacmenu: cannot start %s\n"
 msgstr "pacmenu: 无法启动 %s\n"
 
-#: src/main.c:63 src/main.c:143
+#: src/main.c:63 src/main.c:161
 #, c-format
 msgid "pacmenu: cannot write %s\n"
 msgstr "pacmenu: 无法写入 %s\n"
 
-#: src/main.c:150
+#: src/main.c:168
 #, c-format
 msgid "Usage: %s [options]\n"
 msgstr "用法：%s [选项]\n"
 
-#: src/main.c:151
+#: src/main.c:169
 msgid "  -C         high contrast: black and white\n"
 msgstr "  -C         高对比度：黑白\n"
 
-#: src/main.c:152
+#: src/main.c:170
 msgid "  -t SCALE   text size, 0.5 to 2.5 (default 1)\n"
 msgstr "  -t SCALE   文字大小，0.5 到 2.5（默认 1）\n"
 
-#: src/main.c:153
+#: src/main.c:171
 msgid "  -h         this help\n"
 msgstr "  -h         此帮助\n"
 
-#: src/main.c:154
+#: src/main.c:172
 msgid ""
 "  --screenshot FILE [--size WxH] [--query TEXT]\n"
 "             draw the menu to a PNG file, without a compositor\n"
@@ -394,163 +388,170 @@ msgstr ""
 "  --screenshot 文件 [--size WxH] [--query 文本]\n"
 "             不使用合成器，将菜单绘制到 PNG 文件\n"
 
-#: src/main.c:156
-msgid "Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
-msgstr "设置位于 pacmenu.conf：请参阅 /usr/share/doc/pacmenu 中的 pacmenu.conf。\n"
+#: src/main.c:174
+msgid ""
+"Settings are in pacmenu.conf: see pacmenu.conf in /usr/share/doc/pacmenu.\n"
+msgstr ""
+"设置位于 pacmenu.conf：请参阅 /usr/share/doc/pacmenu 中的 pacmenu.conf。\n"
 
-#: src/main.c:177
+#: src/main.c:195
 #, c-format
 msgid "pacmenu: cannot use the language \"%s\"\n"
 msgstr "pacmenu: 无法使用语言 \"%s\"\n"
 
-#: src/main.c:189
+#: src/main.c:207
 #, c-format
 msgid "pacmenu: text size must be from %.1f to %.1f\n"
 msgstr "pacmenu: 文字大小必须在 %.1f 到 %.1f 之间\n"
 
-#: src/main.c:198
+#: src/main.c:216
 #, c-format
 msgid "pacmenu: --size is WIDTHxHEIGHT, like 1920x1080\n"
 msgstr "pacmenu: --size 的格式是 宽x高，例如 1920x1080\n"
 
-#: src/main.c:202
+#: src/main.c:220
 #, c-format
 msgid "pacmenu: unknown option %s (try -h)\n"
 msgstr "pacmenu: 未知选项 %s（请尝试 -h）\n"
 
-#: src/main.c:223
+#: src/main.c:242
 #, c-format
 msgid "pacmenu: ignoring %s: it is not private to you\n"
 msgstr "pacmenu: 忽略 %s：它不是您私有的\n"
 
-#: src/main.c:250
+#: src/main.c:272
 #, c-format
 msgid "Logged in as %s."
 msgstr "已以 %s 登录。"
 
-#: src/main.c:251
+#: src/main.c:273
 msgid "Type to search. Page Down and Page Up change section."
 msgstr "输入即可搜索。Page Down 和 Page Up 切换分区。"
 
-#: src/ui.c:87
+#: src/ui.c:108
 msgid "Essentials"
 msgstr "常用"
 
-#: src/ui.c:91
+#: src/ui.c:112
 msgid "Used lately"
 msgstr "最近使用"
 
-#: src/ui.c:99
+#: src/ui.c:120
 msgid "All apps, by kind"
 msgstr "所有应用，按类型"
 
-#: src/ui.c:114
+#: src/ui.c:135
 #, c-format
 msgid "Nothing found for \"%.60s\"."
 msgstr "没有找到 \"%.60s\"。"
 
-#: src/ui.c:116
+#: src/ui.c:137
 msgid "Try another word, like internet, music or downloads."
 msgstr "试试其他词，例如互联网、音乐或下载。"
 
-#: src/ui.c:600 src/ui.c:809
+#: src/ui.c:728 src/ui.c:965
 msgid "Back"
 msgstr "返回"
 
-#: src/ui.c:603
+#: src/ui.c:731
 #, c-format
 msgid "%d app"
 msgid_plural "%d apps"
 msgstr[0] "%d 个应用"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Folder"
 msgstr "文件夹"
 
-#: src/ui.c:607
+#: src/ui.c:735
 msgid "Session"
 msgstr "会话"
 
-#: src/ui.c:671
+#: src/ui.c:804
 msgid "Search apps, folders and settings"
 msgstr "搜索应用、文件夹和设置"
 
 #. TRANSLATORS: asks whether to do what the name says, such as "Leave?"; keep the %s, and use your
 #. * language's question marks. It is also what is said aloud.
-#: src/ui.c:717 src/ui.c:801
+#: src/ui.c:871 src/ui.c:957
 #, c-format
 msgid "%s?"
 msgstr "%s？"
 
-#: src/ui.c:730 src/ui.c:810
+#: src/ui.c:884 src/ui.c:966
 msgid "Cancel"
 msgstr "取消"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "Nothing found."
 msgstr "没有找到。"
 
-#: src/ui.c:803
+#: src/ui.c:959
 #, c-format
 msgid "%d result."
 msgid_plural "%d results."
 msgstr[0] "%d 个结果。"
 
 #. TRANSLATORS: said aloud: the name of the section that was opened, with the full stop of your language.
-#: src/ui.c:806
+#: src/ui.c:962
 #, c-format
 msgid "%s."
 msgstr "%s。"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:67
+#: pacommon/src/config_file.c:83
 #, c-format
 msgid "%s: %s: cannot be read: %s\n"
 msgstr "%s: %s: 无法读取：%s\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:72
+#: pacommon/src/config_file.c:88
 msgid "not a regular file"
 msgstr "不是常规文件"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:73
+#: pacommon/src/config_file.c:89
 msgid "too large"
 msgstr "太大"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:76
+#: pacommon/src/config_file.c:92
 msgid "cannot be read"
 msgstr "无法读取"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:77
+#: pacommon/src/config_file.c:93
 #, c-format
 msgid "%s: %s: %s, ignored\n"
 msgstr "%s: %s: %s，已忽略\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:89
+#: pacommon/src/config_file.c:105
 #, c-format
 msgid "%s: %s:%d: line too long, ignored\n"
 msgstr "%s: %s:%d: 行太长，已忽略\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:90
+#: pacommon/src/config_file.c:106
 #, c-format
 msgid "%s: %s:%d: line has a NUL byte, ignored\n"
 msgstr "%s: %s:%d: 行中含有 NUL 字节，已忽略\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:102
+#: pacommon/src/config_file.c:118
 #, c-format
 msgid "%s: %s:%d: expected \"key = value\"\n"
 msgstr "%s: %s:%d: 应为 \"键 = 值\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:110
+#: pacommon/src/config_file.c:126
 #, c-format
 msgid "%s: %s:%d: ignoring \"%s = %s\"\n"
 msgstr "%s: %s:%d: 已忽略 \"%s = %s\"\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/config_file.c:116
+#: pacommon/src/config_file.c:132
 #, c-format
 msgid "%s: %s: too large, the rest is ignored\n"
 msgstr "%s: %s: 太大，其余部分将被忽略\n"
 
-#: /home/pedroac/Projects/desktop/pacmenu/../pacommon/src/speech.c:61
+#: pacommon/src/icon_theme.c:307
+#, c-format
+msgid "%s: rsvg-convert is not installed, so SVG icons are not shown\n"
+msgstr "%s: 未安装 rsvg-convert，因此不显示 SVG 图标\n"
+
+#: pacommon/src/speech.c:60
 #, c-format
 msgid "%s: cannot reach the speech server, so nothing will be spoken\n"
 msgstr "%s：无法连接语音服务器，因此不会朗读\n"

@@ -12,7 +12,7 @@
 #include "catalog.h"
 #include "config_file.h"
 #include "display.h"
-#include "icons.h"
+#include "icon_theme.h"
 #include "launch.h"
 #include "settings.h"
 #include "speech.h"
@@ -56,7 +56,7 @@ static bool run_entry(int index) {
         fprintf(stderr, _("pacmenu: cannot start %s\n"), e->name);
         return false;
     }
-    if (settings.remember && e->kind != KIND_ACTION) {      /* what was opened, to show it first next time */
+    if (settings.remember && catalog_remembered(e)) {      /* what was opened, to show it first next time */
         char path[1024];
         usage_bump(&usage, e->id);
         if (usage_path(path, sizeof path) && !usage_save(&usage, path))
@@ -112,6 +112,8 @@ static bool on_motion(void *data, double x, double y) {
 }
 
 static void on_button(void *data, double x, double y) { handle_result(data, ui_click(&ui, x, y)); }
+
+static void on_release(void *data) { (void)data; ui_release(&ui); }
 
 static void on_axis(void *data, double dy) { handle_result(data, ui_scroll(&ui, dy * 2)); }
 
@@ -188,7 +190,7 @@ int main(int argc, char **argv) {
     setlocale(LC_ALL, "");
     i18n_init();
     settings_defaults(&settings);
-    pac_config_load("pacmenu", settings_set, &settings);
+    settings_load(&settings);
     if (!i18n_set_language(settings.language))
         fprintf(stderr, _("pacmenu: cannot use the language \"%s\"\n"), settings.language);
 
@@ -233,13 +235,14 @@ int main(int argc, char **argv) {
     catalog_scan_apps(&catalog, &lang);
     catalog_add_folders(&catalog);
     catalog_add_actions(&catalog, &settings);
+    catalog_add_commands(&catalog, &settings);
     catalog_read_defaults(&catalog);
     char path[1024];
     if (settings.remember && usage_path(path, sizeof path)) {
         if (!usage_load(&usage, path)) fprintf(stderr, _("pacmenu: ignoring %s: it is not private to you\n"), path);
         catalog_apply_usage(&catalog, &usage);
     }
-    icons_init(settings.theme_icons);
+    icons_init(settings.theme_icons, "pacmenu");
     ui_init(&ui, &catalog, &settings);
     ui_set_direction(&ui, pac_text_language_rtl(language));   /* a right-to-left language mirrors the menu */
     icons_set_direction(pac_text_language_rtl(language));     /* and takes the right-to-left variants of the icons */
@@ -259,7 +262,7 @@ int main(int argc, char **argv) {
     signal(SIGCHLD, SIG_IGN);       /* what is opened is never waited for */
     App app = { .running = true, .dirty = true };
     DisplayHandlers handlers = {
-        .resize = on_resize, .key = on_key, .motion = on_motion, .button = on_button, .axis = on_axis, .closed = on_closed,
+        .resize = on_resize, .key = on_key, .motion = on_motion, .button = on_button, .release = on_release, .axis = on_axis, .closed = on_closed,
         .preedit = on_preedit, .commit_text = on_commit_text, .delete_before = on_delete_before,
     };
     if (settings.speech) {

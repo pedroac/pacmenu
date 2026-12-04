@@ -36,6 +36,10 @@
 #ifndef MAX_ESSENTIALS
 #define MAX_ESSENTIALS 8
 #endif
+/* The longest text of one "essentials" line. */
+#ifndef ESSENTIAL_LEN
+#define ESSENTIAL_LEN 160
+#endif
 #ifndef MAX_RECENT
 #define MAX_RECENT 4
 #endif
@@ -84,23 +88,7 @@
 #define SPEECH_DESC_DELAY_MS 1500
 #endif
 
-/* ---- icons ---- */
-/* Pictures kept: what is on the screen at once is about 40; the rest is room for scrolling. */
-#ifndef ICON_CACHE
-#define ICON_CACHE 160
-#endif
-/* The most icons made from an SVG file in one frame, each by a run of rsvg-convert (about 15 ms):
- * the rest come in the next frames, so that the menu opens at once. */
-#ifndef ICON_SVG_PER_FRAME
-#define ICON_SVG_PER_FRAME 6
-#endif
-/* The longest a rsvg-convert run may take, in milliseconds, and the most it may write, in bytes. */
-#ifndef SVG_WAIT_MS
-#define SVG_WAIT_MS 1500
-#endif
-#ifndef SVG_OUT_MAX
-#define SVG_OUT_MAX (512 * 1024)
-#endif
+/* ---- icons: the cache and the SVG limits are in pacommon's tunables.h (icon_theme.c) ---- */
 
 /* ---- display ---- */
 /* The largest scale the compositor may ask for. */

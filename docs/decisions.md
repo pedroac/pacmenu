@@ -8,7 +8,8 @@ Why pacmenu is the way it is. A decision that is changed gets an entry here.
   files), draws, and exits when something is opened. Why: idle cost is zero (principle 8) and nothing
   can be stale. Considered: a resident menu that shows and hides; faster to appear, but it needs
   watching the folders of apps and memory all day.
-- **A surface over the whole screen, with a panel in the middle.** Why: a click outside puts the menu
+- **A surface over the working area (not the bars), with a panel in the middle.** The exclusive zone
+  is 0, so the compositor leaves the space the bars reserve. Why: a click outside puts the menu
   away, the keyboard is the menu's (`exclusive`), and a large panel can use the screen. Cost: a
   full-screen buffer (8 MiB at 1080p, drawn only when something changes). Considered: a panel-sized
   surface; it cannot see a click outside.
@@ -49,12 +50,24 @@ Why pacmenu is the way it is. A decision that is changed gets an entry here.
   `/dev/null`. A lock button with no `paclock` installed does nothing, and the menu has closed.
   Known gap (principle 29): the menu should check the first word of an action's command with
   `launch_has` and say so before closing.
-- **pacommon is at `../pacommon`** (`PACOMMON ?= ../pacommon`), as pacbar does. The `pacommon`
-  submodule that was already in this folder is not used.
+- **pacommon is the `./pacommon` submodule when it is checked out, else `../pacommon`.** A change made in
+  `../pacommon` is built here with `make PACOMMON=../pacommon`.
 - **Speech says the state, not the keys.** After every redraw `ui_announce` gives the sentence for the state
   (question, result count, the focused name and what it is); it is spoken only when it differs from the
   last one. The query is never spoken (principle: never what is typed). Opening says who is logged in, only
   when the account is shown (privacy normal). A failed speech server leaves the menu silent, not broken.
+
+## Essentials are one line each
+
+- **`essentials` is repeated, one tile per line, the first line replacing the defaults.** Why: `exec`
+  takes a whole command, which may hold commas, so a comma list could not carry it. The old
+  `essentials = browser, email` (a comma list) and the old role name `editor` are refused and reported, and
+  the tiles stay. The first line of each file starts the list again (`settings_load_file`), so that a
+  person's file can replace the system's; the lines of the example `pacmenu.conf` are commented out.
+  `exec` tiles are entries of the catalog (id `exec:COMMAND`), named by their program, and are not written
+  to the usage file (`catalog_remembered`): a command line may hold a secret.
+- **Leave never ends the person's other sessions.** With no logout program found it asks sway or Hyprland to
+  exit, else `loginctl terminate-session`. `hyprshutdown` is chosen only on Hyprland.
 
 ## Files are written with pacommon's `atomic_write`
 
@@ -100,3 +113,13 @@ Why pacmenu is the way it is. A decision that is changed gets an entry here.
 - **Not done / open:** pacland has no `text-input` and `input-method` relay, so on it nothing happens: the fields work as before. paclock places the input method's window by the first card when there are several screens. Not tried with a real input method (fcitx5, ibus) or on a lock surface (`ext-session-lock`): only tests of the logic and of the drawing. The question that remains is whether a compositor sends text input to a lock surface.
 - **Tests:** hostile input to the events, the order, resets, sizes (pacommon); the drawing and the cursor rectangle (pacmenu, pacgreet, paclock); `utf8_plain` shared by `Field` and `textinput`. Sanitizers clean.
 - **When:** 2026-11-18
+
+## 2026-11-20: the look of paconf
+
+- **Done:** `ui.c` draws like paconf's windows (`kit.c`): a rounded panel (radius 14) on the dark `bg`, rounded cards (8) a little lighter than it, lighter again with a 2 px accent ring on the one with the focus, a rounded search box and scroll bar, and paconf's text, dim, rule and accent colors. High contrast keeps the shared palette. The scrim over the desktop and all the sizes are unchanged.
+- **Tests:** `make test` and `make sanitize` pass; the caret test no longer counts the (now lighter) accent as text. Looked at with `--screenshot`: the first screen, and search results in high contrast (`-C`). Not looked at: a group, the question, right-to-left.
+- **When:** 2026-11-20
+
+### The working area (2026-12-01)
+
+- **Decided:** the surface has an exclusive zone of 0 (it was -1, over the bars): it covers the working area, so a bar stays visible and usable. pacland (`layer_arrange`) places it in what is left of the output after the bars' zones; wlroots-based compositors do the same. Not tried with a real bar and pacmenu together; `--screenshot` does not use the compositor, so it does not show this.

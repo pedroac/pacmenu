@@ -14,7 +14,7 @@
 #include "catalog.h"
 #include "desktop.h"
 #include "i18n.h"
-#include "icons.h"
+#include "icon_theme.h"
 #include "launch.h"
 #include "paths.h"
 #include "search.h"
@@ -262,7 +262,10 @@ static void test_catalog(void) {
     CHECK(catalog_role(&cat, "browser") == catalog_find(&cat, "firefox.desktop"));
     cat.default_app[0][0] = '\0';
     CHECK(catalog_role(&cat, "terminal") == catalog_find(&cat, "kitty.desktop"));
-    CHECK(catalog_role(&cat, "editor") == catalog_find(&cat, "vim.desktop"));
+    CHECK(catalog_role(&cat, "texteditor") == catalog_find(&cat, "vim.desktop"));
+    CHECK(catalog_role(&cat, "editor") < 0);                            /* no aliases */
+    CHECK(catalog_role(&cat, "photomanager") == catalog_find(&cat, "camera.desktop"));   /* Categories=Photography */
+    CHECK(catalog_role(&cat, "spreadsheet") < 0);
     CHECK(catalog_role(&cat, "files") < 0);
     CHECK(catalog_role(&cat, "downloads") == catalog_find(&cat, "folder:downloads"));
     CHECK(catalog_role(&cat, "logout") == catalog_find(&cat, "action:logout"));
@@ -270,10 +273,49 @@ static void test_catalog(void) {
     CHECK(catalog_role(&cat, "") < 0);
 
     uint16_t pick[8];
-    n = catalog_pick(&cat, " browser , nothing,downloads,browser,  ,kitty.desktop", pick, 8);
+    Settings es;
+    settings_defaults(&es);
+    CHECK(settings_set("essentials", "browser", &es) && es.essentials_count == 1);   /* the first line replaces the defaults */
+    CHECK(settings_set("essentials", "nothing", &es) && settings_set("essentials", "downloads", &es));
+    CHECK(settings_set("essentials", "browser", &es) && settings_set("essentials", "kitty.desktop", &es));
+    n = catalog_pick(&cat, &es, pick, 8);
     CHECK(n == 3);                                                      /* what is missing and repeats are left out */
     CHECK(pick[1] == catalog_find(&cat, "folder:downloads"));
-    CHECK(catalog_pick(&cat, "browser,downloads,terminal", pick, 2) == 2);   /* at most max */
+    CHECK(catalog_pick(&cat, &es, pick, 2) == 2);                       /* at most max */
+
+    /* auto: the most used app not yet chosen; auto KIND: of a role or a kind of app; exec: a command */
+    settings_defaults(&es);
+    cat.entry[catalog_find(&cat, "firefox.desktop")].uses = 0;
+    CHECK(settings_set("essentials", "auto", &es));
+    CHECK(catalog_pick(&cat, &es, pick, 8) == 0);                       /* nothing was used yet */
+    cat.entry[catalog_find(&cat, "gimp.desktop")].uses = 5;
+    cat.entry[catalog_find(&cat, "chess.desktop")].uses = 9;
+    CHECK(settings_set("essentials", "auto", &es) && settings_set("essentials", "auto browser", &es));
+    CHECK(settings_set("essentials", "auto  games", &es) && settings_set("essentials", "auto nonsense", &es));
+    CHECK(settings_set("essentials", "autofocus", &es));
+    n = catalog_pick(&cat, &es, pick, 8);
+    CHECK(n == 3 && pick[0] == catalog_find(&cat, "chess.desktop"));    /* the most used first, then the next one */
+    CHECK(pick[1] == catalog_find(&cat, "gimp.desktop"));
+    CHECK(pick[2] == catalog_find(&cat, "chromium.desktop"));           /* no use yet: by name; the games are all taken */
+    CHECK(settings_set("essentials", "exec /usr/bin/mytool --flag", &es));
+    CHECK(settings_set("essentials", "auto", &es) && es.essentials_count == 8 && !settings_set("essentials", "auto", &es));   /* at most MAX_ESSENTIALS */
+    catalog_add_commands(&cat, &es);
+    int mytool = catalog_find(&cat, "exec:/usr/bin/mytool --flag");
+    CHECK(mytool >= 0 && strcmp(cat.entry[mytool].name, "mytool") == 0 && strcmp(cat.entry[mytool].command, "/usr/bin/mytool --flag") == 0);
+    n = catalog_pick(&cat, &es, pick, 8);
+    CHECK(n == 4 && pick[3] == mytool);
+    static Usage used;                                                  /* a command is never written down or counted */
+    used.count = 0;
+    usage_bump(&used, cat.entry[mytool].id);
+    usage_bump(&used, "firefox.desktop");
+    catalog_apply_usage(&cat, &used);
+    CHECK(!catalog_remembered(&cat.entry[mytool]) && cat.entry[mytool].uses == 0);
+    CHECK(catalog_remembered(&cat.entry[catalog_find(&cat, "firefox.desktop")]));
+    CHECK(!catalog_remembered(&cat.entry[catalog_find(&cat, "action:logout")]));
+    for (int i = 0; i < cat.count; i++) cat.entry[i].uses = 0;
+    cat.entry[catalog_find(&cat, "firefox.desktop")].uses = 1;
+    cat.entry[catalog_find(&cat, "gimp.desktop")].uses = 0;
+    cat.entry[catalog_find(&cat, "chess.desktop")].uses = 0;
 
     /* recent: used at least RECENT_MIN_USES times, not what is already shown */
     cat.entry[catalog_find(&cat, "gimp.desktop")].uses = RECENT_MIN_USES;
@@ -362,6 +404,8 @@ static void test_scan(const char *root) {
     snprintf(dirs, sizeof dirs, "%s:relative/dir:%s", a, b);
     setenv("XDG_DATA_DIRS", dirs, 1);
     setenv("XDG_DATA_HOME", "relative", 1);                             /* ignored: not absolute */
+    char *own_home = getenv("HOME") ? strdup(getenv("HOME")) : NULL;
+    setenv("HOME", root, 1);                                            /* so not the developer's own apps */
 
     PathList list;
     paths_data(&list);
@@ -378,6 +422,8 @@ static void test_scan(const char *root) {
     CHECK(catalog_find(&cat, "gone.desktop") < 0);                      /* its TryExec is not there */
     CHECK(catalog_find(&cat, "big.desktop") < 0 && catalog_find(&cat, "fifo.desktop") < 0);
     unsetenv("XDG_DATA_HOME");
+    if (own_home) setenv("HOME", own_home, 1); else unsetenv("HOME");
+    free(own_home);
 }
 
 static void test_folders(const char *root) {
@@ -510,8 +556,13 @@ static void test_settings(void) {
     CHECK(!settings_set("privacy", "loud", &s) && !settings_set("resources", "", &s));
     CHECK(settings_set("resources", "normal", &s) && settings_show_account(&s));
     CHECK(settings_set("terminal", "kitty", &s) && strcmp(s.terminal, "kitty") == 0);
-    CHECK(settings_set("essentials", "browser", &s));
-    CHECK(!settings_set("lock_command", "", &s));
+    CHECK(settings_set("essentials", "browser", &s) && s.essentials_count == 1);
+    CHECK(!settings_set("essentials", "", &s));
+    settings_defaults(&s);                                             /* refused lines leave the tiles alone */
+    CHECK(!settings_set("essentials", "browser, email", &s) && !settings_set("essentials", "editor", &s));
+    CHECK(s.essentials_count == 8);
+    CHECK(settings_set("essentials", "exec a --list=1,2", &s) && s.essentials_count == 1);
+    CHECK(!settings_set("lock_command", "", &s) && settings_set("logout_command", "", &s));
     CHECK(!settings_set("font", "", &s));
     char big[1024];
     memset(big, 'x', sizeof big - 1);
@@ -551,6 +602,78 @@ static void test_example_conf(void) {
         Settings s;                                                    /* and the example's values are accepted */
         settings_defaults(&s);
     }
+}
+
+/* The first "essentials" line of each file starts the list again. */
+static void test_settings_files(const char *root) {
+    char sys[600], own[600];
+    snprintf(sys, sizeof sys, "%s/system.conf", root);
+    snprintf(own, sizeof own, "%s/own.conf", root);
+    write_file(sys, "essentials = home\nessentials = downloads\n", 0644);
+    write_file(own, "essentials = firefox.desktop\n", 0644);
+    Settings s;
+    settings_defaults(&s);
+    settings_load_file(&s, sys);
+    CHECK(s.essentials_count == 2);
+    settings_load_file(&s, own);
+    CHECK(s.essentials_count == 1);
+    CHECK_STR(s.essentials[0], "firefox.desktop");
+    write_file(own, "confirm = yes\n", 0644);                          /* a file without them leaves them */
+    settings_load_file(&s, own);
+    CHECK(s.essentials_count == 1 && s.confirm);
+}
+
+/* What Leave runs when the settings name nothing. */
+static const char *leave_command(void) {
+    Settings s;
+    settings_defaults(&s);
+    catalog_init(&cat);
+    catalog_add_actions(&cat, &s);
+    return cat.entry[catalog_find(&cat, "action:logout")].command;
+}
+
+static void test_logout(const char *root) {
+    char bin[600], file[700];
+    snprintf(bin, sizeof bin, "%s/bin", root);
+    make_dir(bin);
+    char *old_path = getenv("PATH") ? strdup(getenv("PATH")) : NULL;
+    char *old_hypr = getenv("HYPRLAND_INSTANCE_SIGNATURE") ? strdup(getenv("HYPRLAND_INSTANCE_SIGNATURE")) : NULL;
+    setenv("PATH", bin, 1);
+    unsetenv("HYPRLAND_INSTANCE_SIGNATURE");
+    CHECK(strstr(leave_command(), "swaymsg exit") && strstr(leave_command(), "terminate-session"));
+    CHECK(!strstr(leave_command(), "terminate-user"));
+    snprintf(file, sizeof file, "%s/hyprshutdown", bin);
+    write_file(file, "#!/bin/sh\n", 0755);
+    CHECK(strcmp(leave_command(), "hyprshutdown") != 0);               /* not on Hyprland */
+    setenv("HYPRLAND_INSTANCE_SIGNATURE", "x", 1);
+    CHECK_STR(leave_command(), "hyprshutdown");
+    snprintf(file, sizeof file, "%s/pacout", bin);
+    write_file(file, "#!/bin/sh\n", 0755);
+    CHECK_STR(leave_command(), "pacout");
+    if (old_path) setenv("PATH", old_path, 1); else unsetenv("PATH");
+    if (old_hypr) setenv("HYPRLAND_INSTANCE_SIGNATURE", old_hypr, 1); else unsetenv("HYPRLAND_INSTANCE_SIGNATURE");
+    free(old_path);
+    free(old_hypr);
+}
+
+/* The image viewer chosen for JPEG files is not a photo manager. */
+static void test_photomanager(const char *root) {
+    char file[700];
+    snprintf(file, sizeof file, "%s/mimeapps.list", root);
+    write_file(file, "[Default Applications]\nimage/jpeg=imv.desktop\n", 0644);
+    char *old = getenv("XDG_CONFIG_HOME") ? strdup(getenv("XDG_CONFIG_HOME")) : NULL;
+    setenv("XDG_CONFIG_HOME", root, 1);
+    catalog_init(&cat);
+    Entry viewer = { .id = "imv.desktop", .name = "imv", .desc = "", .icon = "", .command = "imv", .kind = KIND_APP };
+    Entry manager = viewer;
+    manager.id = "photos.desktop";
+    manager.roles = 1u << 8;                                            /* the row of "photomanager" */
+    catalog_add(&cat, &viewer, "");
+    catalog_add(&cat, &manager, "");
+    catalog_read_defaults(&cat);
+    CHECK(catalog_role(&cat, "photomanager") == catalog_find(&cat, "photos.desktop"));
+    if (old) setenv("XDG_CONFIG_HOME", old, 1); else unsetenv("XDG_CONFIG_HOME");
+    free(old);
 }
 
 /* ---- starting programs ---- */
@@ -762,7 +885,7 @@ static void test_ui(void) {
 static void test_draw(void) {
     fill_catalog();
     settings_defaults(&set);
-    icons_init(false);
+    icons_init(false, "test");
     static Ui ui;
     for (int contrast = 0; contrast < 2; contrast++) {
         set.high_contrast = contrast;
@@ -831,7 +954,7 @@ static void test_icon_variants(const char *root) {
     setenv("XDG_DATA_DIRS", file, 1);
     setenv("HOME", root, 1);                                            /* no GTK settings to name another theme */
     unsetenv("XDG_DATA_HOME");
-    icons_init(true);
+    icons_init(true, "test");
     icons_set_direction(false);
 
     CHECK(icon_color("go-next") == 'r' && icon_color("go-previous") == 'r' && icon_color("blue") == 'b');
@@ -847,7 +970,7 @@ static void test_icon_variants(const char *root) {
     CHECK(icon_color("go-next") == 'r');                                /* and back */
 
     icons_free();
-    icons_init(false);
+    icons_init(false, "test");
     if (old_dirs) setenv("XDG_DATA_DIRS", old_dirs, 1); else unsetenv("XDG_DATA_DIRS");
     if (old_home) setenv("HOME", old_home, 1); else unsetenv("HOME");
     free(old_dirs);
@@ -881,7 +1004,7 @@ static long box_differences(Ui *ui, cairo_surface_t *a, cairo_surface_t *b) {
 static void test_ime(void) {
     fill_catalog();
     settings_defaults(&set);
-    icons_init(false);
+    icons_init(false, "test");
     static Ui ui;
     ui_init(&ui, &cat, &set);
     ui_resize(&ui, 1366, 768);
@@ -1027,7 +1150,7 @@ static void caret_and_ink(Ui *ui, int *caret, int *ink_lo, int *ink_hi) {
         for (int y = y0; y < y1; y++) {
             const unsigned char *p = data + y * stride + x * 4;
             bool blue = p[0] > 150 && p[0] > p[2] + 60;                 /* B, G, R, A: the accent is a blue */
-            bool light = p[0] > 130 && p[1] > 130 && p[2] > 130;
+            bool light = p[0] > 130 && p[1] > 130 && p[2] > 130 && !blue;
             if (blue && *caret < 0) *caret = x;
             if (light && x >= from && x < to) {
                 if (*ink_lo < 0) *ink_lo = x;
@@ -1041,7 +1164,7 @@ static void caret_and_ink(Ui *ui, int *caret, int *ink_lo, int *ink_hi) {
 static void test_caret_position(void) {
     fill_catalog();
     settings_defaults(&set);
-    icons_init(false);
+    icons_init(false, "test");
     static Ui ui;
     int caret, lo, hi;
     const char *web = "web", *arabic = "\xD9\x85\xD8\xB1\xD8\xAD\xD8\xA8\xD8\xA7", *both = "web \xD9\x85\xD8\xB1\xD8\xAD";
@@ -1080,7 +1203,7 @@ static void test_caret_position(void) {
 static void test_rtl(void) {
     fill_catalog();
     settings_defaults(&set);
-    icons_init(false);
+    icons_init(false, "test");
     static Ui ui;
     ui_init(&ui, &cat, &set);
     ui_resize(&ui, 1366, 768);
@@ -1309,6 +1432,9 @@ int main(void) {
     test_usage(root);
     test_settings();
     test_example_conf();
+    test_settings_files(root);
+    test_logout(root);
+    test_photomanager(root);
     test_launch();
     test_ui();
     test_draw();

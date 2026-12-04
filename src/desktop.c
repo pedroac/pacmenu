@@ -1,4 +1,5 @@
 #include "desktop.h"
+#include "utf8.h"
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -20,8 +21,7 @@ bool desktop_copy(char *dst, size_t size, const char *src) {
     size_t n = strlen(src);
     bool fits = n < size;
     if (!fits) {
-        n = size - 1;
-        while (n > 0 && ((unsigned char)src[n] & 0xC0) == 0x80) n--;   /* not in the middle of a character */
+        n = utf8_boundary(src, size - 1);   /* not in the middle of a character */
     }
     memcpy(dst, src, n);
     dst[n] = '\0';
